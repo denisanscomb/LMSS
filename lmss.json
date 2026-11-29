@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.0",
-    "generated_at": "2026-11-03T21:26:34Z",
+    "generated_at": "2026-11-29T22:27:03Z",
     "node_count": 18555,
     "language": "en"
   },
@@ -19225,7 +19225,7 @@
       "parents": [
         "http://lmss.sali.org/R7LI3BONqNkXbKHKa0t3jyI"
       ],
-      "definition": "Bankruptcy Claims Practice refers to the legal work performed by a Legal Services Provider in the course of a bankruptcy matter, specifically related to the filing, objection, and review of claims.",
+      "definition": "Legal work related to the filing, review, and objection of claims in a bankruptcy matter.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -31354,7 +31354,7 @@
         "http://lmss.sali.org/RCQCiKMTNRjrI3JbFdOhXu2",
         "http://lmss.sali.org/Rb9ymr4tGQwciL1lrwg0UN"
       ],
-      "definition": "The trademark opposition process is a legal procedure that allows third parties to challenge the registration of a trademark before it is officially granted. This process typically occurs after the trademark application has been published, giving interested parties an opportunity to object based on potential conflicts with existing trademarks, likelihood of confusion, or other grounds.",
+      "definition": "Trademark Opposition Practice is a legal procedure that allows third parties to challenge the registration of a trademark before it is officially granted.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -42697,7 +42697,7 @@
       "parents": [
         "http://lmss.sali.org/RDpjRd4voHUosNqZM5fkbfF"
       ],
-      "definition": "Legislative Monitoring Practice involves the continuous tracking, analysis, and reporting of legislative activities, including the introduction, amendment, and passage of bills, resolutions, and regulations. This practice enables stakeholders to stay informed about legislative developments and assess their potential impact on legal and regulatory landscapes.",
+      "definition": "This is the continuous tracking and analysis of legislative activities, including the introduction, amendment, and passage of bills and resolutions, helping stakeholders assess potential impact on the legal and regulatory landscape.",
       "examples": [],
       "pref_label": "Bill Tracking",
       "sources": [],
@@ -42924,7 +42924,7 @@
       "parents": [
         "http://lmss.sali.org/RBWo88jsbY4qHzhlTFr5Np7"
       ],
-      "definition": "Tax practice refers lawyers assisting individuals or organizations in navigating tax laws, including compliance, filing returns, and handling disputes with tax authorities. These lawyers may also advise on tax planning strategies to optimize tax liability and benefit",
+      "definition": "Tax Practice is the area of law concerned with advising individuals and businesses on federal, state, and local tax matters, including tax planning and compliance, preparation and review of tax filings, tax implications of transactions and restructurings, and representation before tax authorities in audits, appeals, and disputes.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -51867,7 +51867,7 @@
       "parents": [
         "http://lmss.sali.org/RDrxLQS4WPXUa6tUdBGdu2r"
       ],
-      "definition": "Analysis of Vendors & Commercial Arrangement Considerations refers to the process of evaluating and assessing the legal obligations and risks associated with commercial relationships and agreements with third-party vendors.",
+      "definition": "This is the evaluation of legal obligations, risks, and continuity issues associated with a debtor's commercial relationships and agreements with third-party vendors",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -54121,7 +54121,7 @@
       "parents": [
         "http://lmss.sali.org/RCC2GjmZO3mWrOPOcd9r0Lc"
       ],
-      "definition": "Regulatory application service refers to legal services related to governmental or regulatory administrative bodies for reviewing and processing applications related to various regulated activities or benefits. These can include applications for licenses, permits, public benefits, or intellectual property rights like patents and trademarks, and involve steps like form submission, documentation verification, and legal review to determine eligibility or compliance.",
+      "definition": "Regulatory Application Service is the preparation and filing of a client's application for approval, license, or registration with a government or regulatory authority.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -54383,7 +54383,7 @@
       "parents": [
         "http://lmss.sali.org/RBnuIEAfenTTxlF3AFiSNtc"
       ],
-      "definition": "Tax Audit Practice involves representing and advising clients during tax audits conducted by tax authorities to ensure compliance with tax laws and regulations. This practice includes preparing documentation, responding to audit inquiries, negotiating with tax authorities, and addressing any discrepancies or issues identified during the audit process.",
+      "definition": "Tax Audit Practice involves representing and advising clients during tax audits conducted by tax authorities to ensure compliance with tax laws and regulations.",
       "examples": [],
       "pref_label": "Tax Examination Practice",
       "sources": [],
@@ -62248,7 +62248,7 @@
       "parents": [
         "http://lmss.sali.org/RKzL5nW7IGg4mvAPFX2MUL"
       ],
-      "definition": "Funds Practice involves the legal aspects of forming, managing, and regulating investment funds, including private equity funds, hedge funds, and venture capital funds. This practice area covers fund structuring, compliance with financial regulations, investor relations, and transactional activities.",
+      "definition": "Funds Practice is advising a client on the formation, structuring, and operation of investment funds, such as private equity, hedge, or mutual funds.",
       "examples": [],
       "pref_label": "Investment Fund Management",
       "sources": [],
@@ -64711,7 +64711,7 @@
       "parents": [
         "http://lmss.sali.org/RCrctN8FUd3Tj5gi4DWHTZx"
       ],
-      "definition": "Food public benefit refers to government programs specifically designed to provide food or food-purchasing assistance to individuals and families facing financial hardship. Programs like the Supplemental Nutrition Assistance Program (SNAP) in the United States or similar initiatives in other countries offer vouchers, electronic benefit transfer cards, or direct food provisions to help ensure access to adequate nutrition.",
+      "definition": "Food Public Benefit refers to government programs specifically designed to provide food or food-purchasing assistance to individuals and families facing financial hardship.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -65650,7 +65650,7 @@
       "parents": [
         "http://lmss.sali.org/RBAslwjHggAEqEvEC7C8oWJ"
       ],
-      "definition": "Legislative drafting practice involves the creation of legal texts that are intended to become laws, typically performed by specialized legal experts or legislative counsel. This practice requires a deep understanding of legal principles, legislative processes, and the ability to write clearly and unambiguously, with the goal of producing enforceable and effective laws.",
+      "definition": "Legislative Drafting Practice is the area of law concerned with the preparation and drafting of legislation, regulations, and related legal instruments.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -66609,7 +66609,7 @@
       "parents": [
         "http://lmss.sali.org/RCNQdoTDumXxFCbORNgfrm7"
       ],
-      "definition": "Analysis of Employee Retention refers to the examination and evaluation of the factors that influence an organization's ability to retain its employees, including but not limited to compensation and benefits packages.",
+      "definition": "This is the examination and evaluation of factors affecting an organization's ability to retain employees, such as compensation, benefits, and retention or incentive programs",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -66879,7 +66879,7 @@
       "parents": [
         "http://lmss.sali.org/R8xrmgt6tyyFf3b2CaMlaOe"
       ],
-      "definition": "Housing public benefit programs refer to government initiatives that provide assistance to individuals or families in obtaining affordable and safe housing. These programs often include subsidies, vouchers, or direct assistance to help low-income or vulnerable populations access housing that meets their needs. The specific eligibility criteria, types of assistance, and regulations governing such programs can vary widely by jurisdiction.",
+      "definition": "Public Housing Benefit programs refer to government initiatives that provide assistance to individuals or families in obtaining affordable and safe housing.",
       "examples": [],
       "pref_label": "Subsidized Housing",
       "sources": [],
@@ -69445,7 +69445,7 @@
       "parents": [
         "http://lmss.sali.org/R7rEmc9PaAz1JI1YpYZGaDg"
       ],
-      "definition": "Fee Objection Practice (Bankruptcy) refers to the legal practice area that deals with objections to fees charged by professionals in bankruptcy cases.",
+      "definition": "Fee Objection Practice refers to the procedure by which a party in interest (creditor, U.S. Trustee, or other stakeholder) formally challenges the fees or expenses requested by a professional in their fee application.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -69505,7 +69505,7 @@
       "parents": [
         "http://lmss.sali.org/RD3LBDAXqjURNXVGHaWXf7s"
       ],
-      "definition": null,
+      "definition": "Patent Examination Practice is the handling of a client's interactions with a patent office during the examination of a pending patent application.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -70157,7 +70157,7 @@
       "parents": [
         "http://lmss.sali.org/R9WeLPiEbGoOavw05ow5nev"
       ],
-      "definition": "An Analysis of Student Loan Obligations involves the review and assessment of student loan agreements and payment histories to determine their current status and implications for debtors, particularly in contexts like bankruptcy or repayment plan negotiations. This analysis helps determine the enforceability, priority, and potential for discharge or restructuring of student loan debts.",
+      "definition": "This is the examination and evaluation of student loan agreements and payment histories to assess their enforceability, priority, and potential for discharge or restructuring within a bankruptcy case.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -70202,7 +70202,7 @@
       "parents": [
         "http://lmss.sali.org/RDrxLQS4WPXUa6tUdBGdu2r"
       ],
-      "definition": "Analysis of Utilities Considerations refers to the evaluation and assessment of the various utility factors involved in an obligation analysis.",
+      "definition": "This is the evaluation and assessment of the various utility factors (electric, gas, water, telecom, etc.) involved in a financial obligation analysis.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -70638,7 +70638,7 @@
       "parents": [
         "http://lmss.sali.org/RDrxLQS4WPXUa6tUdBGdu2r"
       ],
-      "definition": "Analysis of Securities Reporting Considerations refers to the process of examining and evaluating the legal obligations and requirements related to the reporting of securities, including financial statements and other disclosures, in order to ensure compliance with applicable laws and regulations.",
+      "definition": "This is the examination and evaluation of legal obligations related to securities reporting, including financial statements and other required disclosures, to ensure compliance with applicable laws and regulations.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -70744,7 +70744,7 @@
       "parents": [
         "http://lmss.sali.org/R8xrmgt6tyyFf3b2CaMlaOe"
       ],
-      "definition": "A school-based public benefit refers to programs or services provided in educational institutions to support the well-being and education of students, particularly those from low-income backgrounds. Examples include school breakfast and lunch programs, as well as initiatives aimed at improving the educational opportunities and outcomes for disadvantaged students.",
+      "definition": "A School-Based Public Benefit refers to programs or services provided in educational institutions to support the well-being and education of students.",
       "examples": [],
       "pref_label": null,
       "sources": [
@@ -71334,7 +71334,7 @@
       "parents": [
         "http://lmss.sali.org/R9UmIB7M3FM4ZjzKbv8zbId"
       ],
-      "definition": "Zoning Text Amendments refer to the changes made to the written regulations and ordinances that define how the land within different zones can be used. These changes can clarify ambiguities, address new development challenges, or enact new policies, and typically require legal review, public hearings, and governmental approvals.",
+      "definition": "Zoning Text Amendments refer to the changes made to the written regulations and ordinances that define how the land within different zones can be used.",
       "examples": [],
       "pref_label": "Zoning Ordinance Modifications",
       "sources": [],
@@ -74372,7 +74372,7 @@
       "parents": [
         "http://lmss.sali.org/R7LI3BONqNkXbKHKa0t3jyI"
       ],
-      "definition": "Fee and Employment Practice (Bankruptcy) refers to the legal work related to the compensation of professionals and employment issues in the context of bankruptcy proceedings.",
+      "definition": "The retention and compensation of professionals - such as attorneys, accountants, and financial advisors - in bankruptcy proceedings, including court review and approval of their fees and expenses.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -74763,7 +74763,7 @@
       "parents": [
         "http://lmss.sali.org/RCjBhn4sl7PeEM1RmLQ3pT0"
       ],
-      "definition": null,
+      "definition": "IP Portfolio Management is the oversight and maintenance of a client's intellectual property assets.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -75250,7 +75250,7 @@
       "parents": [
         "http://lmss.sali.org/R8xrmgt6tyyFf3b2CaMlaOe"
       ],
-      "definition": "A type of social security benefit funded by general tax revenues rather than individual contributions, typically provided to eligible individuals based on criteria such as age, disability, or income level. Non-contributory benefits aim to provide a basic level of social protection and poverty alleviation for those who may not have contributed sufficiently to qualify for contributory benefits.",
+      "definition": "This is a type of social security benefit funded by general tax revenues rather than individual contributions, typically provided to eligible individuals based on criteria such as age, disability, or income level.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -75445,7 +75445,7 @@
       "parents": [
         "http://lmss.sali.org/RCjBhn4sl7PeEM1RmLQ3pT0"
       ],
-      "definition": "The domain name registration process is a series of steps that an individual or entity must follow to acquire a unique internet domain name. This process typically involves choosing a domain name, checking its availability, and registering it with a domain name registrar.",
+      "definition": "Domain Name Registration Practice is the area of law concerned with securing and managing rights to domain names, including registration, renewal, and transfer of domain names, trademark clearance and conflict searches, and resolving domain name disputes. cybersquatting claims through proceedings like the UDRP.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -76557,7 +76557,7 @@
       "parents": [
         "http://lmss.sali.org/RCijZPAaPw0lgYwtl8qWG67"
       ],
-      "definition": "Services sales practice is the area of law focused on the legal aspects and agreements related to the sale and provision of services, rather than assets. This practice encompasses contract formation, regulatory compliance, liability issues, and the protection of intellectual property related to service transactions.",
+      "definition": "Service Sales Practice is advising a client on the purchase or sale of a business whose primary assets are services rather than goods.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -76572,7 +76572,7 @@
       "parents": [
         "http://lmss.sali.org/R9HPXBgZpsNyy2AbQLv1rLG"
       ],
-      "definition": "Receivership creation refers to the judicial appointment of a receiver to take control of and manage a company's assets during financial distress or litigation. This process aims to protect and preserve the assets while a resolution is sought, often leading to restructuring, liquidation, or sale.",
+      "definition": "Receivership creation refers to the judicial appointment of a receiver to take control of and manage a company's assets during financial distress or litigation.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -78356,7 +78356,7 @@
       "parents": [
         "http://lmss.sali.org/R8xrmgt6tyyFf3b2CaMlaOe"
       ],
-      "definition": "Disability public benefit refers to government-provided financial assistance specifically aimed at individuals who are unable to work due to a disability. These benefits are designed to provide a safety net by replacing lost income or covering additional costs associated with the disability. In the United States, this can include Social Security Disability Insurance (SSDI), Social Security disability insurance, and Supplemental Security Income (SSI).",
+      "definition": "Disability Public Benefit refers to government-provided financial assistance specifically aimed at individuals who are unable to work due to a disability. These benefits are designed to provide a safety net by replacing lost income or covering additional costs associated with the disability.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -79359,7 +79359,7 @@
       "parents": [
         "http://lmss.sali.org/RE5Fc26D4606fC0Cd7664845"
       ],
-      "definition": "Provision used for less complex entities (e.g., small businesses). As defined by Subchapter V (11 USC 1181)",
+      "definition": "This provision is used by less complex entities, such as small businesses, offering a faster, lower-cost reorganization process—including no disclosure statement requirement, no U.S. Trustee fees, and only the debtor may propose a plan.",
       "examples": [],
       "pref_label": "Subchapter V Bankruptcy",
       "sources": [],
@@ -80029,7 +80029,7 @@
       "parents": [
         "http://lmss.sali.org/RDrxLQS4WPXUa6tUdBGdu2r"
       ],
-      "definition": "Analysis of Pre-Petition Lien Issues refers to the examination and evaluation of any legal claims or encumbrances on property that arise before the filing of a bankruptcy petition.",
+      "definition": "This is the examination and evaluation of legal claims or encumbrances on property arising before the filing of a bankruptcy petition.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -83240,7 +83240,7 @@
       "parents": [
         "http://lmss.sali.org/R527Rr0DAZ1Lu9VPx6QRbj"
       ],
-      "definition": "Use Tax Practice refers to the application, administration, and enforcement of taxes on the use, storage, or consumption of goods and services that were not subject to sales tax at the time of purchase. These taxes are designed to complement sales taxes and ensure that all taxable transactions are taxed appropriately, even if the purchase occurs out of state or through an online retailer.",
+      "definition": "Use Tax Practice is advising a client on compliance with taxes imposed on the use, storage, or consumption of goods purchased without payment of sales tax.",
       "examples": [],
       "pref_label": "Consumption Tax Practice",
       "sources": [],
@@ -85203,7 +85203,7 @@
       "parents": [
         "http://lmss.sali.org/R9p98NogvwJk1MnJgYzuiZd"
       ],
-      "definition": "Appropriations Practice involves advice regarding the management and oversight of the allocation and disbursement of funds within an organization, whether it be governmental, private, or nonprofit. This practice helps ensure that financial resources are allocated in accordance with legal and organizational guidelines to support designated projects and operations.",
+      "definition": "Advice on the allocation, oversight, and disbursement of funds across governmental, private, and nonprofit organizations, ensuring compliance with legal and organizational requirements.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -86423,7 +86423,7 @@
       "parents": [
         "http://lmss.sali.org/RKzL5nW7IGg4mvAPFX2MUL"
       ],
-      "definition": "Employment Transactions Practice refers to the area of law that involves the structuring, negotiation, and documentation of agreements related to employment relationships. This includes contracts, compensation plans, and other legal frameworks governing the employee-employer dynamic.",
+      "definition": "Employment Transactions Practice is advising a client on the negotiation and drafting of agreements governing the employment relationship, such as offer letters, employment contracts, and severance agreements.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -86637,7 +86637,7 @@
       "parents": [
         "http://lmss.sali.org/RDEuNPJBSNIARaYTXJwi86w"
       ],
-      "definition": "Regulatory Disclosure Practice involves the legal requirements and procedures for disclosing information to regulatory authorities. This practice area includes compliance with disclosure laws, reporting obligations, transparency standards, and the management of regulatory filings and communications.",
+      "definition": "Regulatory Disclosure Practice is the preparation and filing of a client's disclosures required by a government or regulatory authority.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -88450,7 +88450,7 @@
       "parents": [
         "http://lmss.sali.org/RD3LBDAXqjURNXVGHaWXf7s"
       ],
-      "definition": "The patent assessment process is a systematic investigation conducted to ascertain the novelty and non-obviousness of an invention by examining existing patents and other relevant technical literature. This process is crucial for determining the likelihood of obtaining a patent and avoiding infringement of existing patents.",
+      "definition": "Patent Assessment Practice is the evaluation of a client's invention or patent to assess its patentability, validity, or strategic value.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -89611,7 +89611,7 @@
       "parents": [
         "http://lmss.sali.org/R957mHhJSapbowW1nGWXSwT"
       ],
-      "definition": "Asset Valuation Practice refers to the specialized area of Asset Analysis that involves determining the monetary value of a particular asset or group of assets.",
+      "definition": "Asset Valuation Practice determines the fair market or monetary value of an asset or group of assets.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -96279,7 +96279,7 @@
       "parents": [
         "http://lmss.sali.org/R0AuW63fjdVitHseE1v4yx"
       ],
-      "definition": "A Claims Filing Practice (Bankruptcy) is a legal practice that involves the preparation and submission of claims in a bankruptcy case.",
+      "definition": "A Claims Filing Practice is a legal practice that involves the preparation and submission of claims on behalf of creditors in a bankruptcy case to secure their right to recovery from the debtor's estate.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -97892,7 +97892,7 @@
       "parents": [
         "http://lmss.sali.org/R7rEmc9PaAz1JI1YpYZGaDg"
       ],
-      "definition": "The Employment Application Process (Bankruptcy) refers to the legal procedures and requirements involved in filing for bankruptcy as it relates to employment of bankruptcy professionals.",
+      "definition": "Employment Application Process refers to the procedure by which trustees, committees, or debtors-in-possession seek court approval to retain and compensate professionals (attorneys, accountants, advisors) from estate funds.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -99410,7 +99410,7 @@
       "parents": [
         "http://lmss.sali.org/RCgV7EJVSCJGEILuJzCYEpz"
       ],
-      "definition": "A formal negotiation process between an employer (or group of employers) and a group of employees (or their representatives, usually a union) aimed at reaching agreements on employment conditions. This event typically involves discussions on wages, working hours, benefits, and other terms of employment.",
+      "definition": "This is a formal negotiation process between an employer (or group of employers) and a group of employees (or their representatives, usually a union) aimed at reaching agreements on employment conditions.",
       "examples": [],
       "pref_label": "Labor Agreement Negotiation",
       "sources": [],
@@ -101497,7 +101497,7 @@
       "parents": [
         "http://lmss.sali.org/RVepUKz5GeHoBckLITWcMT"
       ],
-      "definition": "The concept of \"Analysis of Monthly Operating Reports\" refers to the examination and evaluation of financial reports that detail a company's monthly operations, with the purpose of identifying trends and making informed decisions.",
+      "definition": "This is the examination and evaluation of financial reports that detail a company's monthly operations, with the purpose of identifying trends and making informed decisions.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -101784,7 +101784,7 @@
       "parents": [
         "http://lmss.sali.org/RDrxLQS4WPXUa6tUdBGdu2r"
       ],
-      "definition": "Analysis of Financial Reports refers to the process of examining and evaluating financial statements and other financial information to assess the financial health and performance of an individual or organization, as part of the broader legal obligation analysis.",
+      "definition": "This is the examination and evaluation of financial statements and related data to assess an individual's or organization's financial health, performance, and obligations",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -102159,7 +102159,7 @@
       "parents": [
         "http://lmss.sali.org/R5mVKmojg3FKSzxupI6FLy"
       ],
-      "definition": "Secondary Offering Practice involves the sale of shares by existing shareholders, typically through a public offering, after the company's initial public offering (IPO). It includes the legal and regulatory processes to ensure compliance with securities laws and protect investors' interests.",
+      "definition": "Secondary Offering Practice is advising a client on the offer and sale of previously issued securities by existing shareholders or the company.",
       "examples": [],
       "pref_label": "Follow-On Offering Practice",
       "sources": [],
@@ -103089,7 +103089,7 @@
       "parents": [
         "http://lmss.sali.org/R8xrmgt6tyyFf3b2CaMlaOe"
       ],
-      "definition": "Assessment of eligibility for public benefits by a lawyer or other legal service provider involves a comprehensive review and analysis of an individual's or family's financial, social, and legal circumstances to determine their qualification for specific government assistance programs. This pre-application assessment typically includes gathering documentation, evaluating against program criteria, and providing legal advice on how best to present the case to maximize chances of approval",
+      "definition": "Assessment of Eligibility for Public Benefits is the evaluation of a client's eligibility for government assistance programs.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -103240,7 +103240,7 @@
       "parents": [
         "http://lmss.sali.org/RCNQdoTDumXxFCbORNgfrm7"
       ],
-      "definition": "The concept of \"Analysis of Benefits Plans\" refers to the examination and evaluation of employee benefits plans, such as health insurance and retirement plans, to determine their effectiveness and compliance with legal requirements.",
+      "definition": "This is the evaluation of employee benefits plans, such as health insurance and retirement plans, to determine their effectiveness and compliance with legal requirements.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -108153,7 +108153,7 @@
       "parents": [
         "http://lmss.sali.org/R7LI3BONqNkXbKHKa0t3jyI"
       ],
-      "definition": "Asset Analysis is the process of evaluating and examining the value and condition of assets in the context of a regulatory, bankruptcy or financial restructuring matter, including asset valuation, due diligence, investigation, turnover, recovery, and financial advisory practices.",
+      "definition": "Evaluation of the value, condition, and status of assets in a regulatory, bankruptcy, or restructuring matter, including valuation, due diligence, investigation, recovery, and turnover.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -112348,7 +112348,7 @@
         "http://lmss.sali.org/RCijZPAaPw0lgYwtl8qWG67",
         "http://lmss.sali.org/RlOHXQDunuaC2onsYyruMi"
       ],
-      "definition": "Asset Sales Practice refers to the legal practice area that deals with the sale of assets, such as property or businesses, typically in the context of bankruptcy or restructuring proceedings.",
+      "definition": "Asset Sales Practice is advising a client on the purchase or sale of specific business assets, rather than an entire entity.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -112517,7 +112517,7 @@
       "parents": [
         "http://lmss.sali.org/RxNwDQ5PLYnwvIGnKx1FwR"
       ],
-      "definition": "Employee Rights Campaigns Practice involves strategic efforts by labor unions and other worker advocacy groups to influence corporate behavior and policy, often through public relations, media, legal, and political pressure. These campaigns aim to improve working conditions, secure collective bargaining rights, and address labor-related grievances within corporations.",
+      "definition": "This is the strategic use of public relations, media, legal, and political pressure by labor unions and worker advocacy groups to influence corporate behavior, improve working conditions, and secure collective bargaining rights.",
       "examples": [],
       "pref_label": "Union Campaign Practice",
       "sources": [],
@@ -113660,7 +113660,7 @@
       "parents": [
         "http://lmss.sali.org/R9UmIB7M3FM4ZjzKbv8zbId"
       ],
-      "definition": "Zoning Map Amendments involve the modification of an official zoning map, which visually represents land-use classifications within a jurisdiction. These changes can shift boundaries, reclassify areas, or add new zones and are generally subjected to public hearings, environmental reviews, and regulatory approvals.",
+      "definition": "Zoning Map Amendments involve the modification of an official zoning map, which visually represents land-use classifications within a jurisdiction. These changes can shift boundaries, reclassify areas, or add new zones.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -114991,7 +114991,7 @@
       "parents": [
         "http://lmss.sali.org/Rb9ymr4tGQwciL1lrwg0UN"
       ],
-      "definition": "The trademark renewal process is a legal procedure that allows the owner of a registered trademark to extend the protection of the trademark beyond its initial term. This process typically involves submitting a renewal application and paying the required fees before the expiration of the current registration period.",
+      "definition": "Trademark Renewal Practice is the preparation and filing of a client's application to renew a registered trademark.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -116271,7 +116271,7 @@
       "parents": [
         "http://lmss.sali.org/R527Rr0DAZ1Lu9VPx6QRbj"
       ],
-      "definition": "Income tax practice refers to the area of law where lawyers assist clients in matters related to personal or corporate income tax, including compliance, filing, and dispute resolution with tax authorities. Lawyers in this field often advise on effective tax planning strategies to minimize liability while adhering to applicable laws and regulations.",
+      "definition": "Income Tax Practice is the assistance in matters related to personal or corporate income tax, including compliance and filing with tax authorities.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -116393,7 +116393,7 @@
       "parents": [
         "http://lmss.sali.org/R7LI3BONqNkXbKHKa0t3jyI"
       ],
-      "definition": "This is a type of bankruptcy where an individual's or company's assets are sold to pay off creditors. The debtor is typically absolved of further responsibility for the debts once the assets are liquidated, and the proceeds are distributed amongst the creditors.",
+      "definition": "Liquidation Bankruptcy is a form of bankruptcy in which a debtor's non-exempt assets are sold by a trustee to repay creditors, after which most remaining eligible debts are discharged",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -118758,7 +118758,7 @@
         "http://lmss.sali.org/R7K2qUhID6JtseZQoE6bEEf",
         "http://lmss.sali.org/RvpVqC4Gt7SDHOy4JCOKCy"
       ],
-      "definition": "Fund Formation (Service) refers to the legal work performed by a Legal Services Provider in the process of creating a new investment fund, including the drafting of necessary documents and compliance with regulatory requirements.",
+      "definition": "Fund Formation Practice is advising a client on the structuring, formation, and organization of an investment fund.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -119122,7 +119122,7 @@
       "parents": [
         "http://lmss.sali.org/RDrxLQS4WPXUa6tUdBGdu2r"
       ],
-      "definition": "Analysis of Insurance Considerations refers to the process of evaluating the potential impact of insurance policies on a legal obligation, such as a contract or tort liability.",
+      "definition": "This is the evaluation of the potential impact of insurance coverage, including scope, exclusions, and indemnification, on a legal obligation such as a contract or tort liability.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -119468,7 +119468,7 @@
       "parents": [
         "http://lmss.sali.org/RDrxLQS4WPXUa6tUdBGdu2r"
       ],
-      "definition": "Analysis of Use of Cash: A detailed examination and evaluation of the way in which money is being utilized in a legal matter, including the identification of any potential issues or concerns.",
+      "definition": "This is the examination and evaluation of how cash is being utilized in a legal matter.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -120063,7 +120063,7 @@
       "parents": [
         "http://lmss.sali.org/RD3LBDAXqjURNXVGHaWXf7s"
       ],
-      "definition": null,
+      "definition": "Patent Post-Issuance Practice is the handling of matters affecting a client's patent after it has issued, such as maintenance, reissue, or reexamination.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -120350,7 +120350,7 @@
       "parents": [
         "http://lmss.sali.org/RLIW6W1ctClGqwD8mjbMeQ"
       ],
-      "definition": "Zoning Document Amendments pertain to the formal changes made to official zoning documents such as zoning maps and zoning ordinance text. These amendments can be initiated by private individuals, developers, or government bodies and usually require a comprehensive legal and regulatory review process, often including public hearings and official approvals.",
+      "definition": "Zoning Document Amendments is the preparation and filing of a client's request to amend a zoning ordinance or map.",
       "examples": [],
       "pref_label": "Zoning Ordinance Revisions",
       "sources": [],
@@ -121126,7 +121126,7 @@
       "parents": [
         "http://lmss.sali.org/RDrxLQS4WPXUa6tUdBGdu2r"
       ],
-      "definition": "Analysis of Pre-Petition Debt Agreements refers to the examination and evaluation of agreements related to debts that were made before the filing of a bankruptcy petition.",
+      "definition": "This is the examination of debt agreements entered into before a bankruptcy filing.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -122768,7 +122768,7 @@
       "parents": [
         "http://lmss.sali.org/RBWo88jsbY4qHzhlTFr5Np7"
       ],
-      "definition": "Estate Management Practice refers to the administration and oversight of a person's estate, including assets, liabilities, and financial affairs, both during their lifetime and after their death. It encompasses tasks such as estate planning, executing wills, managing trusts, and ensuring compliance with legal and tax obligations.",
+      "definition": "Estate Management Practice refers to the administration and oversight of a person's estate—including assets, liabilities, and financial affairs—both during their lifetime and after death",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -124370,7 +124370,7 @@
       "parents": [
         "http://lmss.sali.org/R9S2EhOfmkyvLAnWE5nnULo"
       ],
-      "definition": "Analysis of DIP Financing refers to the examination and evaluation of the debtor-in-possession financing obtained by a company during bankruptcy proceedings, as a means of determining the best use of available cash.",
+      "definition": "This is the examination and evaluation of DIP (debtor-in-possession) financing obtained during bankruptcy proceedings, as a means of determining the best use of available cash.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -126263,7 +126263,7 @@
       "parents": [
         "http://lmss.sali.org/R527Rr0DAZ1Lu9VPx6QRbj"
       ],
-      "definition": "Sales tax practice refers to the specialized legal service in which lawyers advise businesses on the collection, remittance, and reporting of sales tax, as well as represent them in disputes with tax authorities. The practice covers understanding jurisdictional differences, ensuring compliance with state and local regulations, and managing audits or assessments.",
+      "definition": "Sales Tax Practice is advising businesses on compliance with taxes imposed on the sale of goods or services.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -126839,7 +126839,7 @@
       "parents": [
         "http://lmss.sali.org/RDrxLQS4WPXUa6tUdBGdu2r"
       ],
-      "definition": "The Analysis of Dischargeability Issues is the examination and evaluation of whether a particular debt can be eliminated through bankruptcy.",
+      "definition": "This is the examination and evaluation of whether a particular debt can be eliminated through bankruptcy.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -127851,7 +127851,7 @@
       "parents": [
         "http://lmss.sali.org/RmiM5JwX7zJYQs8QRneJYR"
       ],
-      "definition": "Asset-Based Lending Practice involves legal work related to providing loans secured by a borrower's assets, such as inventory, accounts receivable, or equipment. This practice includes drafting and negotiating loan agreements, conducting due diligence on collateral, and ensuring compliance with relevant laws and regulations.",
+      "definition": "Asset-Based Lending Practice is advising a client on loans secured by collateral such as accounts receivable, inventory, or equipment.",
       "examples": [],
       "pref_label": "Secured Financing Legal Practice",
       "sources": [],
@@ -129020,7 +129020,7 @@
       "parents": [
         "http://lmss.sali.org/RBWo88jsbY4qHzhlTFr5Np7"
       ],
-      "definition": "Immigration legal service refers to the range of legal assistance provided to individuals seeking to navigate immigration laws, regulations, and procedures. This can include help with visa applications, asylum requests, deportation defense, and naturalization processes, among other immigration-related matters, and is usually provided by specialized immigration attorneys or legal firms",
+      "definition": "Immigration Service refers to the range of legal assistance provided to individuals seeking to navigate immigration laws, regulations, and procedures. This can include help with visa applications, asylum requests, deportation defense, and naturalization processes, among other immigration-related matters.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -130804,7 +130804,7 @@
       "parents": [
         "http://lmss.sali.org/R9bCaZjWhV1f2PgQiwzAkDm"
       ],
-      "definition": "Estate Planning Practice involves the preparation and arrangement of an individual's estate to manage and distribute assets during their lifetime and after death. It includes creating legal documents such as wills, trusts, and powers of attorney to ensure that an individual's wishes are followed and to minimize taxes and legal complications.",
+      "definition": "Estate Planning Practice involves the preparation and arrangement of an individual's estate to manage and distribute assets during their lifetime and after death.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -136855,7 +136855,7 @@
       "parents": [
         "http://lmss.sali.org/R9bCaZjWhV1f2PgQiwzAkDm"
       ],
-      "definition": "Estate Administration Practice refers to the process of managing and settling an individual's estate after their death, including distributing assets to beneficiaries, paying debts, and handling legal and tax obligations. It involves probate proceedings, inventorying assets, and ensuring the deceased's wishes as outlined in their will are fulfilled.",
+      "definition": "Estate Administration Practice refers to the process of managing and settling an individual's estate after their death.",
       "examples": [],
       "pref_label": "Probate Administration",
       "sources": [],
@@ -137509,7 +137509,7 @@
       "parents": [
         "http://lmss.sali.org/R957mHhJSapbowW1nGWXSwT"
       ],
-      "definition": "A specialized area of Asset Analysis that involves conducting thorough investigations and assessments of assets to identify potential risks and liabilities before making investment decisions.",
+      "definition": "This is investigations and assessments of assets to identify potential risks and liabilities before making investment decisions.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -141508,7 +141508,7 @@
       "parents": [
         "http://lmss.sali.org/RBibKbig5QuS9ec9M3W5136"
       ],
-      "definition": "Crisis Communications Practice involves providing legal advice and services related to managing and disseminating information during crises, aimed at protecting and maintaining an entity's reputation and legal standing. This practice addresses communication strategies, media relations, and stakeholder engagement in high-pressure situations.",
+      "definition": "This is the management and dissemination of information during crises to protect an entity's reputation and legal standing, encompassing communication strategy, media relations, and stakeholder engagement in high-pressure situations.",
       "examples": [],
       "pref_label": "Emergency Public Relations Practice",
       "sources": [],
@@ -142353,7 +142353,7 @@
       "parents": [
         "http://lmss.sali.org/R7sgtbXdF14e3ePN4uNRj5J"
       ],
-      "definition": null,
+      "definition": "Trademark Portfolio Management is the oversight and maintenance of a client's trademark assets.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -142760,7 +142760,7 @@
         "http://lmss.sali.org/RCQCiKMTNRjrI3JbFdOhXu2",
         "http://lmss.sali.org/RD3LBDAXqjURNXVGHaWXf7s"
       ],
-      "definition": "The patent opposition process is a legal procedure that allows third parties to challenge the validity of a patent or patent application. This process is intended to ensure that patents are only granted for inventions that meet the criteria of novelty, inventiveness, and industrial applicability.",
+      "definition": "Patent Opposition Practice is a legal procedure that allows third parties to challenge the validity of a patent or patent application.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -144704,7 +144704,7 @@
       "parents": [
         "http://lmss.sali.org/R7rEmc9PaAz1JI1YpYZGaDg"
       ],
-      "definition": "The Employment Objection Process (Bankruptcy) refers to the legal procedure in bankruptcy cases where an objection is raised regarding the employment of a professional, such as an attorney or accountant, by the debtor.",
+      "definition": "Employment Objection Process refers to the procedure by which a party in interest (creditor, U.S. Trustee, or other stakeholder) formally objects to a professional's employment application.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -145096,7 +145096,7 @@
       "parents": [
         "http://lmss.sali.org/R8sLSP3fcYlpo2TNHbyFkQ8"
       ],
-      "definition": "Shelf Takedown refers to the process of issuing and selling securities from an existing shelf registration. This method allows companies to quickly and efficiently raise capital by taking down portions of the previously registered securities when market conditions are favorable.",
+      "definition": "Shelf Takedown is advising a client on the offer and sale of securities drawn from a previously filed shelf registration.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -145902,7 +145902,7 @@
       "parents": [
         "http://lmss.sali.org/RCbyTWtFSAZ87yEK8J1VaD"
       ],
-      "definition": "Nonprofit formation practice refers to the legal service where lawyers assist in establishing nonprofit organizations, guiding clients through aspects like drafting bylaws, filing for tax-exempt status, and ensuring compliance with state and federal laws. This specialized legal service aims to create a compliant and effective organizational structure that meets the client's charitable, educational, or social objectives.",
+      "definition": "Non-Profit Formation Practice is advising a client on the formation and structuring of a non-profit organization.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -146882,7 +146882,7 @@
       "parents": [
         "http://lmss.sali.org/RCQCiKMTNRjrI3JbFdOhXu2"
       ],
-      "definition": "Trade Safeguards Disputes involve legal proceedings related to the application of safeguard measures, which are temporary restrictions on imports to protect domestic industries from serious injury caused by increased imports. This practice includes representing clients in disputes before international trade bodies and ensuring compliance with international trade agreements.",
+      "definition": "This involves legal proceedings related to safeguard measures—temporary import restrictions imposed to protect domestic industries from serious injury caused by increased imports—including representing clients in disputes before trade authorities or international bodies and ensuring compliance with applicable trade agreements.",
       "examples": [],
       "pref_label": "International Trade Protection Litigation",
       "sources": [],
@@ -147558,7 +147558,7 @@
       "parents": [
         "http://lmss.sali.org/R957mHhJSapbowW1nGWXSwT"
       ],
-      "definition": "Examiner Investigation Practice refers to the process of analyzing and evaluating assets by an examiner in order to investigate and gather information related to a legal matter.",
+      "definition": "This is the process by which an examiner analyzes and evaluates assets, records, and conduct to investigate and gather information relevant to a legal matter.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -147788,7 +147788,7 @@
       "parents": [
         "http://lmss.sali.org/RCJp6a5TjeoT3FpwDKff9ux"
       ],
-      "definition": "Mother and Child Health Public Benefit refers to specialized government programs aimed at providing healthcare services or financial assistance specifically for mothers and their children. These may cover prenatal care, childbirth, postnatal care, and pediatric services to ensure the health and well-being of both mother and child. In the United States, one such program is the Children's Health Insurance Program (CHIP).",
+      "definition": "Mother and Child Health Public Benefit refers to specialized government programs aimed at providing healthcare services or financial assistance specifically for mothers and their children. These may cover prenatal care, childbirth, postnatal care, and pediatric services to ensure the health and well-being of both mother and child.",
       "examples": [],
       "pref_label": "Children's Health Insurance Programs (CHIP)",
       "sources": [],
@@ -147865,7 +147865,7 @@
       "parents": [
         "http://lmss.sali.org/R7LI3BONqNkXbKHKa0t3jyI"
       ],
-      "definition": "Insolvency Practice encompasses the legal processes and procedures involved in handling the financial distress and liquidation of individuals and businesses unable to meet their debt obligations. It includes bankruptcy filings, debt restructuring, and the administration of insolvent estates. In the United Kingdom, insolvency is distinct from the U.S. concept of Bankruptcy.",
+      "definition": "Insolvency Practice encompasses the legal processes and procedures for handling the financial distress, restructuring, or liquidation of individuals and businesses unable to meet their debt obligations, including bankruptcy filings, debt restructuring, and the administration of insolvent estates. In the United Kingdom, \"insolvency\" is a distinct legal concept from the U.S. term \"bankruptcy.\"",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -148520,7 +148520,7 @@
       "parents": [
         "http://lmss.sali.org/RBWo88jsbY4qHzhlTFr5Np7"
       ],
-      "definition": "Disaster relief refers to the provision of immediate and coordinated assistance, including legal resources and services, to individuals and communities affected by natural or human-made catastrophes. The aim is to alleviate suffering, minimize further damage, and provide legal support for recovery and rebuilding efforts. Particular services might include helping obtain benefits and assistance, clearing title to property, and dealing with insurance.",
+      "definition": "Disaster Relief Practice refers to the provision of immediate, coordinated legal assistance to individuals and communities affected by natural or human-made catastrophes",
       "examples": [],
       "pref_label": "Emergency Response",
       "sources": [],
@@ -149444,7 +149444,7 @@
       "parents": [
         "http://lmss.sali.org/RBAslwjHggAEqEvEC7C8oWJ"
       ],
-      "definition": "Public comment in the context of rulemaking refers to the procedure that allows individuals, organizations, or other stakeholders to submit their views and concerns on proposed regulations before they are finalized. This practice is often mandated by law in democratic systems and aims to enhance transparency, public participation, and the quality of the regulatory process.",
+      "definition": "Public Comment Practice is the area of law concerned with advising clients on participation in the rulemaking process, including drafting and submitting formal comments on proposed regulations, analyzing regulatory proposals for legal and practical impact, and advocating before agencies during public comment periods.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -151466,7 +151466,7 @@
       "parents": [
         "http://lmss.sali.org/R8xrmgt6tyyFf3b2CaMlaOe"
       ],
-      "definition": "Old Age Public Benefits refer to government programs designed to provide financial assistance, healthcare, and other forms of support to individuals who have reached retirement age. These programs aim to ensure a reasonable standard of living and access to necessary services for elderly citizens.",
+      "definition": "Old Age Public Benefits refer to government programs designed to provide financial assistance, healthcare, and other forms of support to individuals who have reached retirement age.",
       "examples": [],
       "pref_label": "Social Security Benefits",
       "sources": [],
@@ -153106,7 +153106,7 @@
       "parents": [
         "http://lmss.sali.org/R81q0MYebZZv26XtzcIvVJ5"
       ],
-      "definition": "In-home supportive service disability benefit is a specific type of public assistance program designed to help individuals with disabilities receive essential care and services within their own homes rather than in institutional settings. These benefits can cover a range of services including personal care, meal preparation, and medical monitoring, and aim to enhance the quality of life for disabled individuals by enabling them to live more independently.",
+      "definition": "In-home Supportive Service Disability Benefit is a specific type of public assistance program designed to help individuals with disabilities receive essential care and services within their own homes rather than in institutional settings.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -153607,7 +153607,7 @@
       "parents": [
         "http://lmss.sali.org/R8xrmgt6tyyFf3b2CaMlaOe"
       ],
-      "definition": "Unemployment public benefits refer to government programs that provide financial assistance to individuals who have lost their jobs and are actively seeking new employment. These benefits are typically time-limited and contingent on meeting certain eligibility criteria like work history and reason for unemployment.",
+      "definition": "Unemployment Public Benefits refer to government programs that provide financial assistance to individuals who have lost their jobs and are actively seeking new employment.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -154572,7 +154572,7 @@
       "parents": [
         "http://lmss.sali.org/R9p98NogvwJk1MnJgYzuiZd"
       ],
-      "definition": "Coalition Formation and Management Practice involves providing legal advice and support for the creation, organization, and governance of coalitions, whether they be political, corporate, or industry-specific. This practice includes drafting agreements, navigating regulatory compliance, and facilitating collaborative strategies among coalition members.",
+      "definition": "Coalition Formation and Management Practice involves providing legal advice and support for the creation, organization, and governance of coalitions. This practice includes drafting agreements, navigating regulatory compliance, and facilitating collaborative strategies among coalition members.",
       "examples": [],
       "pref_label": "Collaborative Governance Practice",
       "sources": [],
@@ -156255,7 +156255,7 @@
       "parents": [
         "http://lmss.sali.org/RDa0Qu7gpJEIhpO0REOfc1p"
       ],
-      "definition": "Domestication Action refers to the legal process of making a foreign judgment enforceable in a jurisdiction different from where it was originally issued. This involves registering or recognizing the judgment in the new jurisdiction to allow for its enforcement, including collections.",
+      "definition": "Domestication Action refers to the legal process of making a foreign judgment enforceable in a different jurisdiction from where it was originally issued.",
       "examples": [],
       "pref_label": "Foreign Judgment Enforcement",
       "sources": [],
@@ -156576,7 +156576,7 @@
       "parents": [
         "http://lmss.sali.org/R8xrmgt6tyyFf3b2CaMlaOe"
       ],
-      "definition": "Health public benefit refers to government programs designed to provide medical services or financial assistance for healthcare needs to eligible individuals. This can include programs like Medicaid in the United States, which offers healthcare coverage to low-income families and individuals.",
+      "definition": "Health Public Benefit refers to government programs designed to provide medical services or financial assistance for healthcare needs to eligible individuals.",
       "examples": [],
       "pref_label": "Medical Assistance",
       "sources": [],
@@ -159120,7 +159120,7 @@
       "parents": [
         "http://lmss.sali.org/R7LI3BONqNkXbKHKa0t3jyI"
       ],
-      "definition": "Debt Repayment Plan Bankruptcy allows individuals with a regular income to develop a plan to repay all or part of their debts over a period of time. This form of bankruptcy can provide the debtor with an opportunity to save their home from foreclosure, reschedule secured debts, and consolidate their obligations into a single payment plan overseen by a bankruptcy trustee.",
+      "definition": "Debt Repayment Plan Bankruptcy allows individuals with regular income to repay all or part of their debts over time through a court-approved plan. It can let the debtor save their home from foreclosure, reschedule secured debts, and consolidate obligations into a single payment overseen by a bankruptcy trustee.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -159180,7 +159180,7 @@
       "parents": [
         "http://lmss.sali.org/RvpVqC4Gt7SDHOy4JCOKCy"
       ],
-      "definition": "Trust Formation (Service) refers to the legal work performed by a Legal Services Provider in creating a trust, which is a legal arrangement where a trustee holds and manages assets for the benefit of a beneficiary.",
+      "definition": "Trust Formation Practice is advising a client on the structuring and formation of a trust to hold and manage assets.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -159332,7 +159332,7 @@
       "parents": [
         "http://lmss.sali.org/RpNOHS1FAVVJkNXIN6L6y7"
       ],
-      "definition": "Tax Dispute Practice, also known as a Tax Controversy Practice, involves representing and advising clients in disputes with tax authorities over tax liabilities, assessments, and compliance issues. This practice includes resolving controversies through negotiation, administrative proceedings, litigation, and alternative dispute resolution methods.",
+      "definition": "Tax Dispute Practice, also known as Tax Controversy Practice, involves representing and advising clients in disputes with tax authorities over tax liabilities, assessments, and compliance issues—resolved through negotiation, administrative proceedings, litigation, or alternative dispute resolution.",
       "examples": [],
       "pref_label": "Tax Controversy Practice",
       "sources": [],
@@ -160765,7 +160765,7 @@
       "parents": [
         "http://lmss.sali.org/R7epmKzXnQGUjQ78UEKxoTG"
       ],
-      "definition": "Inquiry Practice refers to the legal and procedural framework governing the conduct of formal investigations into matters of public concern, often initiated by government bodies or legislative entities. These inquiries aim to uncover facts, make recommendations, and provide accountability, typically involving extensive fact-finding, evidence gathering, and public hearings.",
+      "definition": "Inquiry Practice refers to the legal and procedural framework governing formal investigations into matters of public concern—typically initiated by government or legislative bodies—involving fact-finding, evidence gathering, and public hearings to uncover facts, make recommendations, and ensure accountability.",
       "examples": [],
       "pref_label": "Congressional Investigation Practice",
       "sources": [],
@@ -161231,7 +161231,7 @@
       "parents": [
         "http://lmss.sali.org/RBWo88jsbY4qHzhlTFr5Np7"
       ],
-      "definition": "Economic development refers to the efforts and policies aimed at improving the economic well-being and quality of life in a community, often involving job creation, business growth, and improvements in infrastructure. Laws and regulations in this area can encompass a wide range of topics, including zoning, public funding, tax incentives, environmental assessments, and employment standards.",
+      "definition": "Economic Development Practice refers to legal work supporting efforts and policies aimed at improving a community's economic well-being and quality of life, such as job creation, business growth, and infrastructure improvements",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -163390,7 +163390,7 @@
       "parents": [
         "http://lmss.sali.org/R9HPXBgZpsNyy2AbQLv1rLG"
       ],
-      "definition": "Assignment for the Benefit of Creditors (ABC) is a voluntary liquidation process where a debtor transfers all assets to an assignee, who sells the assets and distributes the proceeds to creditors. This non-judicial alternative to bankruptcy aims to maximize asset value and expedite creditor repayment. Some jurisdictions require court proceedings.",
+      "definition": "Assignment for the Benefit of Creditors (ABC) is a voluntary liquidation process where a debtor transfers all assets to an assignee, who sells the assets and distributes the proceeds to creditors. Some jurisdictions require court proceedings.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -164650,7 +164650,7 @@
       "parents": [
         "http://lmss.sali.org/Rxq2qQYpdo9stHOBIQhub7"
       ],
-      "definition": "Roadway Closing in the context of legal services refers to the legal processes and procedures involved in the temporary or permanent closure of public or private roads. This often entails legal documentation, negotiations with stakeholders, compliance with transportation regulations, and public hearings.",
+      "definition": "Roadway Closing refers to the legal processes and procedures involved in the temporary or permanent closure of public or private roads.",
       "examples": [],
       "pref_label": "Street Closing",
       "sources": [],
@@ -165025,7 +165025,7 @@
       "parents": [
         "http://lmss.sali.org/R7LI3BONqNkXbKHKa0t3jyI"
       ],
-      "definition": "Analyzing entity formation (e.g., corporate documentation), in various areas of law (e.g., bankruptcy, mergers and acquisitions).",
+      "definition": "Evaluating and structuring new legal entities - such as acquisition vehicles, liquidating trusts, or successor companies - created in connection with a bankruptcy or restructuring to facilitate asset transfers, liability allocation, and plan implementation.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -165660,7 +165660,7 @@
       "parents": [
         "http://lmss.sali.org/RBAslwjHggAEqEvEC7C8oWJ"
       ],
-      "definition": "Regulatory Drafting Practice pertains to the specialized process and techniques used to draft rules, regulations, and other official directives issued by regulatory bodies or government agencies. This practice ensures clarity, precision, and legal soundness, while also taking into consideration the policy objectives, compliance challenges, and potential implications for stakeholders",
+      "definition": "Regulatory Drafting Practice is the process and techniques used to draft rules, regulations, and other official directives issued by regulatory bodies or government agencies.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -167189,7 +167189,7 @@
       "parents": [
         "http://lmss.sali.org/RCNQdoTDumXxFCbORNgfrm7"
       ],
-      "definition": "Analysis of Severance Obligations refers to the examination and evaluation of the legal responsibilities and duties of an employer to provide compensation or benefits to an employee upon termination of employment, specifically focusing on the severance package.",
+      "definition": "This is examination and evaluation of an employer's legal obligations to provide severance compensation or benefits to terminated employees",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -167990,7 +167990,7 @@
       "parents": [
         "http://lmss.sali.org/R7LI3BONqNkXbKHKa0t3jyI"
       ],
-      "definition": "A Creditor Meeting and Communication Practice is a specialized area of law within Bankruptcy and Financial Restructuring Practice that deals with the legal procedures and requirements for communication and meetings between creditors and debtors during bankruptcy proceedings.",
+      "definition": "The procedures and requirements for meetings and communications between debtors, creditors, and the trustee during bankruptcy proceedings.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -169004,7 +169004,7 @@
       "parents": [
         "http://lmss.sali.org/R5mVKmojg3FKSzxupI6FLy"
       ],
-      "definition": "A private placement practice refers to the sale of securities directly to a select group of investors, bypassing the public markets. This method allows companies to raise capital more quickly and with fewer regulatory requirements compared to an initial public offering (IPO).",
+      "definition": "Private Placement Practice is advising a client on the offer and sale of securities to select investors without a public offering.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -170709,7 +170709,7 @@
       "parents": [
         "http://lmss.sali.org/RBWo88jsbY4qHzhlTFr5Np7"
       ],
-      "definition": "Regulatory processing service refers to legal services relating to administrative actions by governmental or regulatory bodies to review, assess, and process applications for various services or benefits (e.g., public benefits, intellectual property registration). This service involves steps like form submission, documentation verification, and legal review to determine an applicant's eligibility or the validity of a request, culminating in either approval, denial, or request for additional information",
+      "definition": "Regulatory processing service refers to legal services relating to administrative actions by governmental or regulatory bodies to review, assess, and process applications for various services or benefits (e.g., public benefits, intellectual property registration).",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -172340,7 +172340,7 @@
       "parents": [
         "http://lmss.sali.org/RD3LBDAXqjURNXVGHaWXf7s"
       ],
-      "definition": null,
+      "definition": "Patent Application Amendments Practice is the preparation and filing of amendments to a client's pending patent application.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -172640,7 +172640,7 @@
       "parents": [
         "http://lmss.sali.org/RCjBhn4sl7PeEM1RmLQ3pT0"
       ],
-      "definition": "The Copyright Registration Process involves submitting an application to a copyright office, such as the U.S. Copyright Office, along with a copy of the work to be registered and the required fee. Once the application is reviewed and approved, a Copyright Registration Document is issued, serving as public record and prima facie evidence of copyright ownership, which can be advantageous in legal disputes over infringement.",
+      "definition": "Copyright Registration Practice is the area of law concerned with securing copyright protection for original works of authorship through registration with the relevant government authority.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -174854,7 +174854,7 @@
       "parents": [
         "http://lmss.sali.org/RBgyUJt7qyOEtnXbAg6mdTJ"
       ],
-      "definition": "Family Health Public Benefit refers to government programs specifically designed to provide healthcare coverage or financial assistance for medical needs to families. These programs aim to ensure that both adults and children within a family unit have access to necessary healthcare services",
+      "definition": "Family Health Public Benefit refers to government programs specifically designed to provide healthcare coverage or financial assistance for medical needs to families.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -176265,7 +176265,7 @@
       "parents": [
         "http://lmss.sali.org/RDrxLQS4WPXUa6tUdBGdu2r"
       ],
-      "definition": "The Analysis of Employee Benefits/Pensions is the examination and evaluation of the benefits and pension plans provided to employees by an employer, typically in the context of legal obligations.",
+      "definition": "This is the examination and evaluation of the benefits and pension plans provided to employees by an employer.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -176860,7 +176860,7 @@
       "parents": [
         "http://lmss.sali.org/RD3LBDAXqjURNXVGHaWXf7s"
       ],
-      "definition": "The Patent Reexamination Process allows the U.S. Patent and Trademark Office (USPTO) to re-evaluate the validity of an existing patent based on new evidence or prior art not considered during the original examination. This process can be requested by the patent owner or a third party and aims to confirm the patent's claims or cancel them if they are found to be invalid.",
+      "definition": "Patent Reexamination Practice is the handling of proceedings to reexamine the validity of a client's issued patent before a patent office.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -177500,7 +177500,7 @@
       "parents": [
         "http://lmss.sali.org/RCrctN8FUd3Tj5gi4DWHTZx"
       ],
-      "definition": "General Relief Benefit, also known as a general assistance program, refers to a form of public assistance provided by local or state governments to individuals or families who do not qualify for specialized aid programs, such as unemployment or disability benefits. The aim is to offer temporary financial support for basic needs like food, housing, and medical care.",
+      "definition": "General Relief Benefit, also known as a general assistance program, refers to a form of public assistance provided by local or state governments to individuals or families who do not qualify for specialized aid programs, such as unemployment or disability benefits.",
       "examples": [],
       "pref_label": "General Assistance Program Benefit",
       "sources": [],
@@ -178824,7 +178824,7 @@
       "parents": [
         "http://lmss.sali.org/RCrctN8FUd3Tj5gi4DWHTZx"
       ],
-      "definition": "Cash public benefit refers to government programs that provide direct financial assistance to individuals or families who meet certain eligibility criteria, such as income level or employment status. These cash benefits, which can include unemployment compensation, welfare payments, or emergency relief funds, are intended to help recipients meet basic living expenses like housing, utilities, and food.",
+      "definition": "Cash Public Benefit refers to government programs that provide direct financial assistance to individuals or families who meet certain eligibility criteria. These cash benefits can include unemployment compensation, welfare payments, or emergency relief funds.",
       "examples": [],
       "pref_label": "Welfare Benefit",
       "sources": [],
@@ -180501,7 +180501,7 @@
       "parents": [
         "http://lmss.sali.org/R9p98NogvwJk1MnJgYzuiZd"
       ],
-      "definition": "A tabletop exercise practice involves legal work related to conducting simulated scenarios to test and evaluate the effectiveness of an organization’s plans and procedures for handling emergencies or specific situations, such as cybersecurity incidents or disaster recovery. Legal work related to these exercises typically involve discussion-based sessions where participants analyze hypothetical events and collaboratively develop response strategies, as well as the resultant legal implications.",
+      "definition": "Advising clients on and facilitating simulated exercises to test the effectiveness of an organization’s plans and procedures for handling emergencies or specific situations, such as cybersecurity incidents or disaster recovery. Often includes discussion-based scenario sessions and analysis of the resulting legal implications.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -180561,7 +180561,7 @@
       "parents": [
         "http://lmss.sali.org/Rxq2qQYpdo9stHOBIQhub7"
       ],
-      "definition": "Density Credit Transactions refer to the buying, selling, or transferring of development rights, allowing property owners to adjust the allowable density of development on their land. These transactions are typically facilitated through legal agreements and are overseen by regulatory agencies to ensure compliance with land use and zoning laws.",
+      "definition": "Density Credit Transactions is the handling of a client's purchase, sale, or transfer of development density credits between properties.",
       "examples": [],
       "pref_label": "Transfer of Development Rights",
       "sources": [],
@@ -181422,7 +181422,7 @@
         "http://lmss.sali.org/R7LI3BONqNkXbKHKa0t3jyI",
         "http://lmss.sali.org/R8nycgMSnQGSzh9LvnqnhQ7"
       ],
-      "definition": null,
+      "definition": "Financing obtained by a debtor to fund its emergence from bankruptcy, used to repay creditors, satisfy plan obligations, and provide working capital for post-emergence operations.",
       "examples": [],
       "pref_label": "Exit Financing",
       "sources": [],
@@ -181482,7 +181482,7 @@
       "parents": [
         "http://lmss.sali.org/R527Rr0DAZ1Lu9VPx6QRbj"
       ],
-      "definition": "Excise Tax Practice refers to the application, administration, and enforcement of taxes imposed on specific goods, services, or activities, such as alcohol, tobacco, fuel, and gambling. These taxes are typically levied at the point of production or sale and are often used to generate revenue and regulate consumption of certain products.",
+      "definition": "Excise Tax Practice refers to the application, administration, and enforcement of taxes imposed on specific goods, services, or activities, such as alcohol, tobacco, fuel, and gambling.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -181609,7 +181609,7 @@
       "parents": [
         "http://lmss.sali.org/RDpjRd4voHUosNqZM5fkbfF"
       ],
-      "definition": "Judicial Branch Monitoring Practice involves the continuous observation, analysis, and reporting of activities and decisions within the judiciary, including court rulings, legal precedents, and judicial appointments. This practice helps stakeholders stay informed about judicial developments and assess their implications for the legal and regulatory environment.",
+      "definition": "This is the continuous observation and analysis of judicial activities and decisions, including court rulings, legal precedents, and judicial appointments, in order to help stakeholders assess implications for the legal and regulatory environment.",
       "examples": [],
       "pref_label": "Judicial Activity Tracking",
       "sources": [],
@@ -182002,7 +182002,7 @@
       "parents": [
         "http://lmss.sali.org/R6KiJE1p0Wdu1UXAXMTgZJ"
       ],
-      "definition": "The concept of \"Analysis of Vendor Contracts\" refers to the examination and evaluation of agreements between a company and its suppliers or service providers, with a focus on identifying potential risks and ensuring compliance with legal and business requirements.",
+      "definition": "This is the examination and evaluation of agreements between a company and its suppliers or service providers, with a focus on identifying potential risks and ensuring compliance with legal and business requirements.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -182227,7 +182227,7 @@
       "parents": [
         "http://lmss.sali.org/Rxq2qQYpdo9stHOBIQhub7"
       ],
-      "definition": "Roadway Dedication is the legal process by which a private entity or individual transfers land to a public entity for the specific purpose of constructing or expanding a public road. This act typically requires formal documentation, legal agreements, and may involve negotiations between private and public parties to meet local planning and zoning requirements.",
+      "definition": "Roadway Dedication is the legal process by which a private entity or individual transfers land to a public entity for the specific purpose of constructing or expanding a public road.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -182971,7 +182971,7 @@
       "parents": [
         "http://lmss.sali.org/RdfKnWpXsG2eBmnS3oJNTF"
       ],
-      "definition": "In the context of contract negotiations, a Contractual Turn refers to each sequential exchange or iteration in the negotiation process, typically involving the drafting, reviewing, and revising of the contract. For example, Turn 1 may involve Party A sending the initial draft of the agreement to Party B, and Turn 2 may involve Party B sending a marked-up draft back to Party A.",
+      "definition": "Negotiation Sequence refers to each sequential exchange or iteration in the contract negotiation process, typically involving the drafting, reviewing, and revising of the agreement",
       "examples": [],
       "pref_label": "Contractual Turn",
       "sources": [],
@@ -183001,7 +183001,7 @@
       "parents": [
         "http://lmss.sali.org/Rb9ymr4tGQwciL1lrwg0UN"
       ],
-      "definition": null,
+      "definition": "Trademark Application Process is the preparation and filing of a client's application to register a trademark.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -183983,7 +183983,7 @@
       "parents": [
         "http://lmss.sali.org/RBWo88jsbY4qHzhlTFr5Np7"
       ],
-      "definition": null,
+      "definition": "Intellectual Property Registration Practice is the area of law concerned with securing legal protection for intellectual property assets — such as trademarks, patents, and copyrights — through registration with the relevant government authorities, including preparing and filing applications, responding to office actions, and maintaining registrations over time.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -184453,7 +184453,7 @@
       "parents": [
         "http://lmss.sali.org/RCJp6a5TjeoT3FpwDKff9ux"
       ],
-      "definition": "Pediatric Screening and Intervention Public Benefit refers to programs like the Early Periodic Screening, Diagnosis, and Treatment (EPSDT) Program in the U.S., which provides comprehensive healthcare services for children and adolescents. The program aims to identify and treat medical conditions early through regular screenings, diagnostic services, and treatment.",
+      "definition": "Pediatric Screening and Intervention Public Benefit refers to programs which provide comprehensive healthcare services for children and adolescents.",
       "examples": [],
       "pref_label": "EPSDT",
       "sources": [],
@@ -185481,7 +185481,7 @@
       "parents": [
         "http://lmss.sali.org/R527Rr0DAZ1Lu9VPx6QRbj"
       ],
-      "definition": "Property tax practice refers to the set of procedures and regulations involved in the assessment, collection, and administration of property taxes by government authorities. This practice includes determining the value of properties, calculating the tax owed based on assessed values, and managing the collection and allocation of property tax revenues to fund public services and infrastructure.",
+      "definition": "Property Tax Practice refers to the set of procedures and regulations involved in the assessment, collection, and administration of property taxes by government authorities.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -187176,7 +187176,7 @@
       "parents": [
         "http://lmss.sali.org/R8xrmgt6tyyFf3b2CaMlaOe"
       ],
-      "definition": "Food and cash public benefit refers to government programs that provide financial assistance and food resources to individuals or families in need. Cash benefits, often delivered through electronic benefit transfer (EBT) cards or direct deposits, are intended to help cover basic living expenses, while food benefits, such as the Supplemental Nutrition Assistance Program (SNAP) in the United States, are designated for purchasing eligible food items.",
+      "definition": "Food and Cash Public Benefit refers to government programs that provide financial assistance and food resources to individuals or families in need.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -188353,7 +188353,7 @@
       "parents": [
         "http://lmss.sali.org/RD3fTefpnCuP3Hxdj2ZPXFh"
       ],
-      "definition": "State-provided public benefit refers to assistance programs that are administered and funded at the state or provincial level. These can include state-specific healthcare programs, housing assistance, and educational grants.",
+      "definition": "State-provided Public Benefit refers to assistance programs that are administered and funded at the state or provincial level. These can include state-specific healthcare programs, housing assistance, and educational grants.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -189976,7 +189976,7 @@
       "parents": [
         "http://lmss.sali.org/RXSQ7cfAYqk20qAg9n2wxi"
       ],
-      "definition": "Bankruptcy Initiation Type refers to the classification of bankruptcy proceedings based on who initiates the process. It includes subclasses Voluntary Bankruptcy, where the debtor voluntarily files for bankruptcy, and Involuntary Bankruptcy, where creditors force the debtor into bankruptcy.",
+      "definition": "Classification of bankruptcy proceedings based on who initiates the process, including Voluntary Bankruptcy, (where the debtor voluntarily files for bankruptcy), and Involuntary Bankruptcy (where creditors force the debtor into bankruptcy).",
       "examples": [],
       "pref_label": "Insolvency Initiation Type",
       "sources": [],
@@ -190474,7 +190474,7 @@
       "parents": [
         "http://lmss.sali.org/RVepUKz5GeHoBckLITWcMT"
       ],
-      "definition": "The concept of \"Analysis of Cash Management Reports\" refers to the examination and evaluation of financial reports related to the management of cash, typically performed in the context of a legal matter.",
+      "definition": "This is the examination and evaluation of a debtor's periodic cash flow reports during bankruptcy.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -191240,7 +191240,7 @@
       "parents": [
         "http://lmss.sali.org/Rb9ymr4tGQwciL1lrwg0UN"
       ],
-      "definition": "The trademark search process is a systematic examination conducted to determine whether a proposed trademark is available for use and registration. This process involves checking databases, registers, and other sources to identify any existing trademarks that may conflict with the proposed mark.",
+      "definition": "Trademark Search Practice is the searching and clearance of a proposed trademark to assess its availability for use and registration.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -192461,7 +192461,7 @@
       "parents": [
         "http://lmss.sali.org/R5mVKmojg3FKSzxupI6FLy"
       ],
-      "definition": "Private Investment in Public Equity (PIPE) is a transaction where private investors directly purchase newly issued shares from a publicly traded company, often at a discount to the current market price. Such transactions typically occur when the company seeks to raise capital swiftly, especially during mergers, acquisitions, or other pivotal events.",
+      "definition": "Private Investment in Public Equity Practice is advising a client on the private sale of equity or equity-linked securities by a public company to select investors.",
       "examples": [],
       "pref_label": "PIPE Practice",
       "sources": [],
@@ -192581,7 +192581,7 @@
       "parents": [
         "http://lmss.sali.org/RCjBhn4sl7PeEM1RmLQ3pT0"
       ],
-      "definition": "The Patent Registration Process involves submitting an application to a patent office, such as the United States Patent and Trademark Office (USPTO), which includes a written description of the invention, claims defining the scope of protection, and often drawings. The application undergoes examination for novelty, non-obviousness, and usefulness; if approved, a Patent Registration Document is issued, granting the applicant exclusive rights to the invention for a set period, usually 20 years from the filing date",
+      "definition": "Patent Registration Practice is the area of law concerned with securing patent protection for inventions through registration with the relevant government authority.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -192673,7 +192673,7 @@
       "parents": [
         "http://lmss.sali.org/R8xrmgt6tyyFf3b2CaMlaOe"
       ],
-      "definition": "Provider of public benefits refers to the governmental entity responsible for administering and disbursing public assistance programs. These can be national, state, or local agencies, each offering different types of benefits tailored to the needs and eligibility criteria of their jurisdiction.",
+      "definition": "Provider of Public Benefits refers to the governmental entity responsible for administering and disbursing public assistance programs. These can be national, state, or local agencies, each offering different types of benefits tailored to the needs and eligibility criteria of their jurisdiction.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -196446,7 +196446,7 @@
       "parents": [
         "http://lmss.sali.org/RCzNI1QoW4KZCDSoIqjFHFj"
       ],
-      "definition": "Involuntary Bankruptcy refers to a legal process where creditors file a petition to force an individual or entity into bankruptcy, typically due to unpaid debts, and is a subcategory of the Bankruptcy and Financial Restructuring Practice.",
+      "definition": "Involuntary Bankruptcy refers to a legal process where creditors file a petition to force an individual or entity into bankruptcy.",
       "examples": [],
       "pref_label": "Compulsory Liquidation",
       "sources": [],
@@ -197484,7 +197484,7 @@
       "parents": [
         "http://lmss.sali.org/R7LI3BONqNkXbKHKa0t3jyI"
       ],
-      "definition": "Bankruptcy Motion Practice refers to the legal procedures and strategies involved in filing and responding to motions in bankruptcy cases, including but not limited to motions for relief from automatic stay, objections to claims, and motions to dismiss.",
+      "definition": "The procedures and strategies for filing, opposing, and arguing motions within a bankruptcy case - such as motions for relief from the automatic stay, claim objections, and motions to dismiss or convert.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -198764,7 +198764,7 @@
       "parents": [
         "http://lmss.sali.org/R5mVKmojg3FKSzxupI6FLy"
       ],
-      "definition": "A Direct Public Offering (DPO) is a financial instrument that allows a company to offer its shares directly to the public, often without the need for intermediaries like underwriters or brokers. Unlike traditional Initial Public Offerings (IPOs), a DPO bypasses many of the costly fees and requirements, enabling smaller companies to raise capital more directly from individual investors.",
+      "definition": "Direct Public Offering Practice is advising a client on the offer and sale of securities directly to investors without an underwriter.",
       "examples": [],
       "pref_label": "DPO Practice",
       "sources": [],
@@ -199399,7 +199399,7 @@
       "parents": [
         "http://lmss.sali.org/5P5q1BbEcGUo30DABY0eTv"
       ],
-      "definition": "Construction Permit Review",
+      "definition": "Real Estate Permit Review is the evaluation of a client's compliance with permitting requirements for the development or use of real property.",
       "examples": [],
       "pref_label": "Land Use Permit Assessment",
       "sources": [],
@@ -200294,7 +200294,7 @@
       "parents": [
         "http://lmss.sali.org/RXO2u2WBkUUcEG1jczLIcA"
       ],
-      "definition": "Domain Name Dispute Resolution Practice refers to the set of procedures and guidelines followed to resolve conflicts over domain name registrations. This practice typically involves arbitration or mediation processes under policies like the Uniform Domain-Name Dispute-Resolution Policy (UDRP) to address issues such as cybersquatting and trademark infringement.",
+      "definition": "Domain Name Dispute Resolution Practice refers to the legal practice of resolving conflicts over domain name registrations",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -202064,7 +202064,7 @@
       "parents": [
         "http://lmss.sali.org/Rb9ymr4tGQwciL1lrwg0UN"
       ],
-      "definition": "A trademark cancellation proceeding is a legal process in which a party seeks to remove an existing trademark registration from the official register. This proceeding can be initiated if the trademark is believed to be improperly registered or if it conflicts with a prior trademark.",
+      "definition": "Trademark Cancellation Practice is the handling of proceedings to cancel a registered trademark before a trademark office.",
       "examples": [],
       "pref_label": "Trademark Invalidity Action",
       "sources": [],
@@ -202662,7 +202662,7 @@
       "parents": [
         "http://lmss.sali.org/R9gfE6kHyuByZQuBx64zEoD"
       ],
-      "definition": "Automatic Stay Practice refers to the legal practice of obtaining and enforcing an automatic stay, which is a court order that stops creditors from taking certain actions against a debtor or the debtor's property during a bankruptcy proceeding.",
+      "definition": "This is the legal practice of obtaining and enforcing an automatic stay, including motions to enforce the stay, seek relief from it, or address violations.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -203223,7 +203223,7 @@
       "parents": [
         "http://lmss.sali.org/R9p98NogvwJk1MnJgYzuiZd"
       ],
-      "definition": "Crisis Management Practice refers to the specialized legal advisory services aimed at assisting clients in navigating and mitigating the impact of a crisis situation. This practice involves providing strategic advice, legal risk assessment, and comprehensive crisis response planning to ensure clients effectively manage legal challenges arising from crises.",
+      "definition": "Advice on preparing for, responding to, and recovering from reputational, operational, or legal crises - including rapid-response strategy, stakeholder and media communications, regulatory coordination, and post-crisis remediation.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -203448,7 +203448,7 @@
       "parents": [
         "http://lmss.sali.org/RD3LBDAXqjURNXVGHaWXf7s"
       ],
-      "definition": null,
+      "definition": "Initial Patent Application Practice is the preparation and filing of a client's first patent application for an invention.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -206197,7 +206197,7 @@
       "parents": [
         "http://lmss.sali.org/RE5Fc26D4606fC0Cd7664845"
       ],
-      "definition": "Chapter 11 of the United States Bankruptcy Code allows small businesses to restructure their debts while continuing operations under court supervision. It provides a mechanism for small businesses to create a repayment plan to satisfy creditors and emerge as a viable entity.",
+      "definition": "Subchapter V of Chapter 11 of the United States Bankruptcy Code allows small businesses to restructure their debts while continuing operations under court supervision.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -206527,7 +206527,7 @@
       "parents": [
         "http://lmss.sali.org/RD3fTefpnCuP3Hxdj2ZPXFh"
       ],
-      "definition": "Nation-provided public benefit refers to social assistance programs that are administered and funded by a country's federal or national government. Examples include national healthcare systems, unemployment insurance, and pension schemes.",
+      "definition": "Nation-Provided Public Benefit refers to social assistance programs that are administered and funded by a country's federal or national government. Examples include national healthcare systems, unemployment insurance, and pension schemes.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -208577,7 +208577,7 @@
       "parents": [
         "http://lmss.sali.org/RBWo88jsbY4qHzhlTFr5Np7"
       ],
-      "definition": "A regulatory investigation is a formal inquiry conducted by a governmental or regulatory agency to examine whether laws, regulations, or industry standards have been violated. It aims to ensure compliance, enforce rules, and protect public interests in various sectors such as finance, healthcare, and environmental protection.",
+      "definition": "A regulatory investigation is a formal inquiry conducted by a governmental or regulatory agency to examine whether laws, regulations, or industry standards have been violated.",
       "examples": [],
       "pref_label": "Regulatory Inquiry",
       "sources": [],
@@ -209525,7 +209525,7 @@
       "parents": [
         "http://lmss.sali.org/R6KiJE1p0Wdu1UXAXMTgZJ"
       ],
-      "definition": "The concept of Analysis of Vendor Communications refers to the examination and evaluation of communications between a company and its vendors in order to assess the legal implications and potential risks associated with their commercial arrangements.",
+      "definition": "This is the examination and evaluation of communications between a company and its vendors in order to assess the legal implications and potential risks associated with their commercial arrangements.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -209603,7 +209603,7 @@
       "parents": [
         "http://lmss.sali.org/R7epmKzXnQGUjQ78UEKxoTG"
       ],
-      "definition": "A formal proceeding often used by insurance companies to obtain information about a claim — usually before a suit is filed.",
+      "definition": "Examination Under Oath refers to a sworn, out-of-court interview—typically required by an insurance policy—in which a policyholder or claimant is questioned about a claim to allow the insurer to investigate before deciding on coverage.",
       "examples": [],
       "pref_label": null,
       "sources": [
@@ -211504,7 +211504,7 @@
       "parents": [
         "http://lmss.sali.org/R9p98NogvwJk1MnJgYzuiZd"
       ],
-      "definition": "Governmental Monitoring Practice entails the systematic observation and analysis of activities and decisions across various branches of government to ensure transparency, accountability, and compliance with legal standards. This practice helps organizations and individuals stay informed about legislative, executive, and judicial developments that may impact their interests.",
+      "definition": "Tracking and analyzing legislative, regulatory, and administrative developments relevant to clients — providing timely alerts, briefings, and strategic guidance to help clients anticipate and respond to government action.",
       "examples": [],
       "pref_label": "Public Governance Monitoring",
       "sources": [],
@@ -212308,7 +212308,7 @@
       "parents": [
         "http://lmss.sali.org/R7LI3BONqNkXbKHKa0t3jyI"
       ],
-      "definition": "Obligation Analysis is the process of examining and evaluating the legal responsibilities and duties of a debtor in a bankruptcy or financial restructuring matter, including the analysis of various considerations such as vendor agreements, utilities, securities reporting, liens, financial reports, insurance, cash usage, debt agreements, dischargeability, employee benefits, pensions, and environmental issues.",
+      "definition": "This is the process of examining and evaluating a debtor's legal responsibilities and duties in a bankruptcy or financial restructuring matter — including vendor agreements, utilities, securities reporting, liens, financial reports, insurance, cash usage, debt agreements, dischargeability, employee benefits, pensions, and environmental issues.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -212429,7 +212429,7 @@
       "parents": [
         "http://lmss.sali.org/R8JVOGBEzEQHWl2bYk4uQam"
       ],
-      "definition": "The Patent Search Process involves systematically searching through patent databases to identify existing patents and patent applications that are relevant to a particular invention or technology. This process helps determine the novelty and patentability of the invention, guiding subsequent patent application strategies.",
+      "definition": "The Patent Search Process involves systematically searching through patent databases to identify existing patents and patent applications that are relevant to a particular invention or technology.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -220434,7 +220434,7 @@
       "parents": [
         "http://lmss.sali.org/R7ebzCY0sFThPfMI8qm9qHF"
       ],
-      "definition": null,
+      "definition": "Patent Information Disclosure Statement Preparation Practice is the preparation and filing of a client's disclosure of known prior art to a patent office.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -223045,7 +223045,7 @@
       "parents": [
         "http://lmss.sali.org/R8xrmgt6tyyFf3b2CaMlaOe"
       ],
-      "definition": "Military and Veteran Benefits refer to a range of government programs designed to provide financial, healthcare, educational, and other types of assistance to active-duty military members, veterans, and their families. These benefits are intended to support those who have served in the armed forces and may vary based on service length, deployment history, and other factors. In the United States, these benefits can include medical assistance, disability, educational benefits, mortgage benefits, old age benefits, and other programs.",
+      "definition": "Military and Veteran Benefits refer to a range of government programs designed to provide financial, healthcare, educational, and other types of assistance to active-duty military members, veterans, and their families.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -227940,7 +227940,7 @@
       "parents": [
         "http://lmss.sali.org/R9WeLPiEbGoOavw05ow5nev"
       ],
-      "definition": "An Analysis of Pre-Petition Auto Financing involves reviewing and assessing automobile financing agreements and related financial activities conducted before the filing of a bankruptcy petition. This analysis helps determine the validity, priority, and enforceability of claims against the debtor’s vehicle within the bankruptcy proceedings.",
+      "definition": "This is the examination and evaluation of automobile financing agreements and related activity entered into before the filing of a bankruptcy petition.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -228030,7 +228030,7 @@
       "parents": [
         "http://lmss.sali.org/5P5q1BbEcGUo30DABY0eTv"
       ],
-      "definition": "Real Estate Design Review is the process by which proposed architectural and site designs for a development project are evaluated for their adherence to local design standards, aesthetics, and land use compatibility. This review is usually conducted by a designated committee or governing body and may involve public hearings, expert consultations, and revisions to the initial plans.",
+      "definition": "Real Estate Design Review is the process by which proposed architectural and site designs for a development project are evaluated for their adherence to local design standards, aesthetics, and land use compatibility.",
       "examples": [],
       "pref_label": "Design Approval Process",
       "sources": [],
@@ -229580,7 +229580,7 @@
       "parents": [
         "http://lmss.sali.org/R7ebzCY0sFThPfMI8qm9qHF"
       ],
-      "definition": null,
+      "definition": "Patent Office Examiner Interview Practice is the handling of a client's interview with a patent examiner during examination of a pending application.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -230698,7 +230698,7 @@
       "parents": [
         "http://lmss.sali.org/Rxq2qQYpdo9stHOBIQhub7"
       ],
-      "definition": "Real Estate Zoning Modifications refer to changes in the zoning classifications or rules governing the use, development, or characteristics of a specific parcel of land. These modifications are generally initiated by property owners and require approval from local zoning authorities, often after public hearings, assessments, and legal evaluations.",
+      "definition": "Real Estate Zoning Modifications refer to changes in the zoning classifications or rules governing the use, development, or characteristics of a specific parcel of land.",
       "examples": [],
       "pref_label": "Zoning Amendments",
       "sources": [],
@@ -231148,7 +231148,7 @@
       "parents": [
         "http://lmss.sali.org/RDpjRd4voHUosNqZM5fkbfF"
       ],
-      "definition": "Executive Branch Monitoring Practice entails the systematic observation and analysis of actions and decisions made by the executive branch of government, including regulatory agencies and administrative bodies. This practice ensures that executive activities comply with legal standards and provides stakeholders with insights into regulatory changes and administrative actions.",
+      "definition": "This is the systematic observation and analysis of actions and decisions by the executive branch of government, including regulatory agencies and administrative bodies, in order to provide stakeholders with insight into regulatory changes and administrative actions.",
       "examples": [],
       "pref_label": "Regulatory Monitoring",
       "sources": [],
@@ -231943,7 +231943,7 @@
       "parents": [
         "http://lmss.sali.org/RBbZiBjrGLfGZJoHRTU1ax3"
       ],
-      "definition": "Coalition Management refers to the strategies and processes involved in forming, maintaining, and managing alliances between different political parties or groups within a governmental framework. Effective coalition management is crucial for ensuring stable governance and achieving common policy objectives.",
+      "definition": "Coalition Management refers to the strategies and processes involved in forming, maintaining, and managing alliances between different political parties or groups within a governmental framework.",
       "examples": [],
       "pref_label": "Political Alliance Management",
       "sources": [],
@@ -234159,7 +234159,7 @@
       "parents": [
         "http://lmss.sali.org/RCC2GjmZO3mWrOPOcd9r0Lc"
       ],
-      "definition": "Regulatory Eligibility Determination Legal Service refers to the specialized legal assistance provided by lawyers or legal experts to assess an individual's or entity's eligibility for a specific regulated activity or benefit before formally filing an application. This pre-assessment typically includes a review of relevant laws and regulations, analysis of documentation, and consultation to ensure that the applicant meets the necessary criteria to maximize the chances of approval.",
+      "definition": "Regulatory Eligibility Determination Service is the evaluation of a client's eligibility for a license, approval, or status under applicable regulatory requirements.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -234323,7 +234323,7 @@
       "parents": [
         "http://lmss.sali.org/R7ebzCY0sFThPfMI8qm9qHF"
       ],
-      "definition": null,
+      "definition": "Patent Office Action Response Practice is the preparation and filing of a client's response to an office action issued by a patent office.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -235255,7 +235255,7 @@
       "parents": [
         "http://lmss.sali.org/RLIW6W1ctClGqwD8mjbMeQ"
       ],
-      "definition": "A Real Estate Special Exception is a provision in zoning law that allows a property to be used in a way that deviates from the general zoning regulations of that area, usually granted after review and approval by a local governing body. This exception is subject to specific conditions and limitations aimed at minimizing adverse effects on surrounding properties.",
+      "definition": "Real Estate Special Exception is the handling of a client's application for a special exception to zoning requirements affecting real property.",
       "examples": [],
       "pref_label": "Zoning Variance",
       "sources": [],
@@ -236779,7 +236779,7 @@
       "parents": [
         "http://lmss.sali.org/R8xrmgt6tyyFf3b2CaMlaOe"
       ],
-      "definition": "A type of social security benefit funded by contributions from employees, employers, or both, typically through payroll taxes. Eligibility for contributory benefits is usually based on the individual's contribution history and may include benefits such as retirement pensions, disability insurance, and unemployment insurance.",
+      "definition": "This is a type of social security benefit funded by contributions from employees, employers, or both, typically through payroll taxes. Eligibility for contributory benefits is usually based on the individual's contribution history and may include benefits such as retirement pensions, disability insurance, and unemployment insurance.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -237293,7 +237293,7 @@
         "http://lmss.sali.org/R9S2EhOfmkyvLAnWE5nnULo",
         "http://lmss.sali.org/R9gfE6kHyuByZQuBx64zEoD"
       ],
-      "definition": "Adequate Protection Practice refers to the legal practice of ensuring that a creditor's interest in collateral is protected during bankruptcy proceedings, typically through the use of cash or other forms of relief from stay.",
+      "definition": "This is the legal practice of ensuring that a creditor's interest in collateral is protected during bankruptcy proceedings.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -237851,7 +237851,7 @@
       "parents": [
         "http://lmss.sali.org/R9WeLPiEbGoOavw05ow5nev"
       ],
-      "definition": "An Analysis of Pre-Petition Mortgage involves the examination and evaluation of mortgage agreements and related financial transactions that occurred before the filing of a bankruptcy petition. This analysis helps determine the validity, priority, and enforceability of claims against the debtor's property within the bankruptcy proceedings.",
+      "definition": "This is the examination and evaluation of mortgage agreements and related transactions entered into before the filing of a bankruptcy petition.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -239205,7 +239205,7 @@
       "parents": [
         "http://lmss.sali.org/R9S2EhOfmkyvLAnWE5nnULo"
       ],
-      "definition": "Analysis of Cash Management: A process of examining and evaluating the flow and use of cash within an organization, including the identification of areas for improvement and the development of strategies to optimize cash management.",
+      "definition": "This is the examination and evaluation of an organization's cash flow and controls, including identifying areas for improvement and developing strategies to optimize cash use.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -240142,7 +240142,7 @@
       "parents": [
         "http://lmss.sali.org/R7LI3BONqNkXbKHKa0t3jyI"
       ],
-      "definition": "Avoidance Action Practice refers to the legal work performed by a Legal Services Provider in the Bankruptcy and Financial Restructuring Practice area, which involves pursuing actions to recover assets or payments made by a debtor prior to filing for bankruptcy.",
+      "definition": "Pursuing actions to recover assets or payments made by a debtor prior to filing for bankruptcy.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -241240,7 +241240,7 @@
       "parents": [
         "http://lmss.sali.org/Rb9ymr4tGQwciL1lrwg0UN"
       ],
-      "definition": "Customs recordal is a legal mechanism that allows intellectual property rights holders to register their trademarks or other IP rights with customs authorities. This registration enables customs officials to monitor and detain shipments that may contain counterfeit or infringing goods.",
+      "definition": "Customs Recordal Practice is the registration of a client's trademark or copyright with customs authorities to prevent the import of infringing goods.",
       "examples": [
         "For example, Gucci could record its trademarks with the U.S. Customs, allowing those customs officials to monitor and detain shipments that may contain counterfeit or infringing Gucci knockoff products."
       ],
@@ -243654,7 +243654,7 @@
       "parents": [
         "http://lmss.sali.org/R5mVKmojg3FKSzxupI6FLy"
       ],
-      "definition": "An Initial Public Offering (IPO) is the process of offering shares of a private company to the public for the first time in order to raise capital, and is a type of Equity Financing.",
+      "definition": "Initial Public Offering Practice is advising a client on the process of offering securities to the public for the first time through a listed exchange.",
       "examples": [],
       "pref_label": "IPO Practice",
       "sources": [],
@@ -244062,7 +244062,7 @@
       "parents": [
         "http://lmss.sali.org/RCjBhn4sl7PeEM1RmLQ3pT0"
       ],
-      "definition": "The Trademark Registration Process involves filing an application with a governmental authority, such as the United States Patent and Trademark Office (USPTO), that includes the name, logo, or other mark to be registered, along with the goods or services it will represent. The application undergoes examination for distinctiveness and potential conflicts with existing trademarks; if approved, a Trademark Registration Document is issued, granting the owner exclusive rights to use the mark in commerce for the specified goods or services",
+      "definition": "Trademark Registration Practice is the area of law concerned with securing trademark protection for brands, logos, and other identifying marks through registration with the relevant government authority.",
       "examples": [],
       "pref_label": "Trademark Prosecution Process",
       "sources": [],
@@ -246715,7 +246715,7 @@
       "parents": [
         "http://lmss.sali.org/Rxq2qQYpdo9stHOBIQhub7"
       ],
-      "definition": "Clearing title refers to the process of resolving legal issues, claims, or encumbrances that could cloud the ownership status or legal rights associated with a particular property or piece of real estate. This process typically involves investigating and addressing any outstanding liens, disputes, or defects in the property's title to establish a clean and unambiguous ownership status. Clearing title is often necessary when buying or selling real estate to ensure that the buyer receives clear and marketable title to the property.",
+      "definition": "Clearing Title is the process of resolving liens, claims, or other defects affecting a client's ownership of real property.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -247889,7 +247889,7 @@
       "parents": [
         "http://lmss.sali.org/R9HPXBgZpsNyy2AbQLv1rLG"
       ],
-      "definition": "Individualized restructuring involves private negotiations between a debtor and one or more creditors to modify the terms of existing debt agreements. This process allows parties to tailor solutions to their specific needs without court intervention, often resulting in revised payment schedules, reduced interest rates, or partial debt forgiveness.",
+      "definition": "Individualized restructuring involves private negotiations between a debtor and one or more creditors to modify the terms of existing debt agreements.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -248486,7 +248486,7 @@
       "parents": [
         "http://lmss.sali.org/R8sLSP3fcYlpo2TNHbyFkQ8"
       ],
-      "definition": "Shelf Registration is a process that allows a company to register a new issue of securities without having to sell the entire issue at once, enabling the company to sell portions of the issue over time. This method provides flexibility and efficiency in accessing capital markets as conditions become favorable.",
+      "definition": "Shelf Registration is advising a client on registering securities for offer and sale on a delayed or continuous basis over time.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -249593,7 +249593,7 @@
       "parents": [
         "http://lmss.sali.org/R7sgtbXdF14e3ePN4uNRj5J"
       ],
-      "definition": null,
+      "definition": "Patent Portfolio Management is the oversight and maintenance of a client's patent assets.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -251012,7 +251012,7 @@
       "parents": [
         "http://lmss.sali.org/RBWo88jsbY4qHzhlTFr5Np7"
       ],
-      "definition": "Audit practice refers to the systematic process of evaluating and examining an organization's records, processes, operations, and performance — ensuring compliance with laws, standards, and regulations. Audits can relate to many areas of law (e.g., Tax, Employment, Regulatory).",
+      "definition": "Audit Practice refers to the systematic process of evaluating and examining an organization's records, processes, operations, and performance to ensure compliance with applicable laws, standards, and regulations",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -252255,7 +252255,7 @@
       "parents": [
         "http://lmss.sali.org/R7LI3BONqNkXbKHKa0t3jyI"
       ],
-      "definition": "Asset Disposition Practice refers to the legal practice area that deals with the management and disposal of assets in the context of bankruptcy and financial restructuring, including the sale and abandonment of assets.",
+      "definition": "The management and disposal of assets in a bankruptcy or restructuring matter, including the sale, transfer, or abandonment of assets.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -256422,7 +256422,7 @@
       "parents": [
         "http://lmss.sali.org/R8xrmgt6tyyFf3b2CaMlaOe"
       ],
-      "definition": "A pension benefit is a periodic payment made to an employee who has retired from work, based on the employee's years of service and salary history. It is typically provided as part of a retirement plan, ensuring financial security for the retiree.",
+      "definition": "A Pension Benefit is a periodic payment made to an employee who has retired from work, based on the employee's years of service and salary history. It is typically provided as part of a retirement plan, ensuring financial security for the retiree.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -256575,7 +256575,7 @@
       "parents": [
         "http://lmss.sali.org/R5mVKmojg3FKSzxupI6FLy"
       ],
-      "definition": "Rights Offering Practice is a method of equity financing in which a company offers its existing shareholders the right to purchase additional shares of stock, typically at a discounted price, before the shares are offered to the general public. This practice allows companies to raise capital while giving current shareholders the opportunity to maintain their proportional ownership.",
+      "definition": "Rights Offering Practice is advising a client on an offering that gives existing shareholders the right to purchase additional shares, typically at a discount.",
       "examples": [],
       "pref_label": "Rights Issue",
       "sources": [],
@@ -258206,7 +258206,7 @@
       "parents": [
         "http://lmss.sali.org/R7Vo4lupZdSYNhCwK7FvjDA"
       ],
-      "definition": "Analysis of KEIPs and KERPs refers to the examination and evaluation of key employee incentive plans and key employee retention plans in order to determine their effectiveness and impact on employee retention within an organization.",
+      "definition": "This is the examination and evaluation of KEIPs (Key Employee Incentive Plans) and KERPs (Key Employee Retention Plans) in order to determine their effectiveness and impact on employee retention within an organization.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -259524,7 +259524,7 @@
       "parents": [
         "http://lmss.sali.org/R7ebzCY0sFThPfMI8qm9qHF"
       ],
-      "definition": null,
+      "definition": "PCT Application Practice is the preparation and filing of a client's international patent application under the Patent Cooperation Treaty.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -259706,7 +259706,7 @@
       "parents": [
         "http://lmss.sali.org/RDrxLQS4WPXUa6tUdBGdu2r"
       ],
-      "definition": "Analysis of Environmental Considerations refers to the process of evaluating and assessing the potential environmental impacts and consequences of a legal obligation or action.",
+      "definition": "This is the process of evaluating and assessing the potential environmental impacts and consequences of a legal obligation or action.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -260272,7 +260272,7 @@
       "parents": [
         "http://lmss.sali.org/RCbyTWtFSAZ87yEK8J1VaD"
       ],
-      "definition": "Business formation practice refers to the legal service in which lawyers assist individuals in establishing a new business, covering aspects like selecting the appropriate business structure, filing necessary paperwork, and ensuring compliance with local, state, and federal regulations. Lawyers in this field guide clients through legal complexities to mitigate risk and create a sound legal foundation for the business",
+      "definition": "Business Formation Practice is advising a client on the selection, formation, and structuring of a business entity, such as a corporation, LLC, or partnership.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -261713,7 +261713,7 @@
       "parents": [
         "http://lmss.sali.org/RBibKbig5QuS9ec9M3W5136"
       ],
-      "definition": "Corporate Campaigns Practice involves the development and execution of strategy and strategic communication efforts aimed at influencing corporate policies and practices. This practice includes managing campaigns that address issues such as employee rights, environmental sustainability, and corporate social responsibility to achieve specific advocacy goals.",
+      "definition": "This is the development and execution of strategic communication efforts aimed at influencing corporate policies and practices, addressing issues such as employee rights, environmental sustainability, and corporate social responsibility to achieve advocacy goals.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -261879,7 +261879,7 @@
       "parents": [
         "http://lmss.sali.org/RD3fTefpnCuP3Hxdj2ZPXFh"
       ],
-      "definition": null,
+      "definition": "Locally Provided Public Benefit is a government assistance program administered by a city, county, or other local authority, rather than a state or federal agency.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -262182,7 +262182,7 @@
       "parents": [
         "http://lmss.sali.org/RBWo88jsbY4qHzhlTFr5Np7"
       ],
-      "definition": "Real Estate Regulatory Services refers to legal services related to working with governmental or authorized entities and procedures regarding the monitoring, licensing, and regulating real estate activities within a jurisdiction. These services relate to changes and compliance with laws, rules, and standards related to property transactions, development, and management.",
+      "definition": "Real Estate Regulatory Services is the area of law concerned with working with government and other authorized entities that monitor, license, and regulate real estate activity within a jurisdiction, including compliance with laws, rules, and standards governing property transactions, development, and management",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -263588,7 +263588,7 @@
       "parents": [
         "http://lmss.sali.org/RvpVqC4Gt7SDHOy4JCOKCy"
       ],
-      "definition": "The creation of a new business entity by two or more parties working together, typically performed by a legal services provider as part of their entity formation services.",
+      "definition": "Joint Venture Formation Practice is advising a client on the structuring, negotiation, and formation of a joint venture with another party.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -283288,7 +283288,7 @@
       "parents": [
         "http://lmss.sali.org/RBWo88jsbY4qHzhlTFr5Np7"
       ],
-      "definition": null,
+      "definition": "Trade and Advertising Regulatory Practice is the area of law concerned with advising clients on compliance with trade and advertising regulations.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -283303,7 +283303,7 @@
       "parents": [
         "http://lmss.sali.org/0Fxf0YFE86MQsRt5qZxUwc"
       ],
-      "definition": null,
+      "definition": "Claim Substantiation Practice is advising a client on ensuring that advertising or marketing claims are supported by adequate evidence.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -283318,7 +283318,7 @@
       "parents": [
         "http://lmss.sali.org/0Fxf0YFE86MQsRt5qZxUwc"
       ],
-      "definition": null,
+      "definition": "Pricing Regulatory Practice is advising a client on compliance with laws governing the pricing, discounting, and price disclosure of goods or services.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -283333,7 +283333,7 @@
       "parents": [
         "http://lmss.sali.org/0Fxf0YFE86MQsRt5qZxUwc"
       ],
-      "definition": null,
+      "definition": "Promotions and Sweepstakes Practice is advising a client on compliance with laws governing contests, sweepstakes, and other promotional offers.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -283348,7 +283348,7 @@
       "parents": [
         "http://lmss.sali.org/RBWo88jsbY4qHzhlTFr5Np7"
       ],
-      "definition": null,
+      "definition": "Telecommunications, Media and Entertainment Regulatory Practice is the area of law concerned with advising clients in the telecommunications, media, and entertainment industries on compliance with applicable regulatory frameworks.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -283363,7 +283363,7 @@
       "parents": [
         "http://lmss.sali.org/1eBnOl7E5JvXM95Kp0BPsX"
       ],
-      "definition": null,
+      "definition": "Telemarketing and Promotional Emails Practice is advising a client on compliance with laws governing telemarketing calls and unsolicited promotional emails.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -283378,7 +283378,7 @@
       "parents": [
         "http://lmss.sali.org/RpNOHS1FAVVJkNXIN6L6y7"
       ],
-      "definition": null,
+      "definition": "Self-Regulatory Body Proceeding Practice refers to the legal practice of representing parties in disputes, investigations, or enforcement actions before self-regulatory organizations (SROs)—such as FINRA or the NFA—that create and enforce industry-specific rules under government oversight.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -283468,7 +283468,7 @@
       "parents": [
         "http://lmss.sali.org/RBWo88jsbY4qHzhlTFr5Np7"
       ],
-      "definition": null,
+      "definition": "Environmental Regulatory Practice refers to the legal practice of advising and representing clients on compliance with environmental laws and regulations—such as air and water quality, waste management, and contamination and remediation—including representation in enforcement actions or regulatory disputes.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -283483,7 +283483,7 @@
       "parents": [
         "http://lmss.sali.org/6y2k9qZUYfimPjSon475sY"
       ],
-      "definition": null,
+      "definition": "Natural Resource Damage Assessment Practice is the area of law concerned with evaluating and addressing liability for injury to natural resources — such as land, water, wildlife, and habitat",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -283558,7 +283558,7 @@
       "parents": [
         "http://lmss.sali.org/R8ELRGhhhBTGpLeP16rBF4e"
       ],
-      "definition": null,
+      "definition": "Employee Non-Disclosure Agreement (NDA) Practice is the preparation and negotiation of a client's agreements to protect confidential information shared with or by employees.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -283573,7 +283573,7 @@
       "parents": [
         "http://lmss.sali.org/RDa0Qu7gpJEIhpO0REOfc1p"
       ],
-      "definition": null,
+      "definition": "Insurance Recovery Practice refers to the legal practice of identifying, analyzing, and pursuing insurance coverage and payment on behalf of a policyholder",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -283618,7 +283618,7 @@
       "parents": [
         "http://lmss.sali.org/RBWo88jsbY4qHzhlTFr5Np7"
       ],
-      "definition": null,
+      "definition": "Privacy Practice is the area of law concerned with the collection, use, storage, and disclosure of personal data, including compliance with privacy statutes and regulations, drafting privacy policies and data processing agreements, and advising on data breach response and regulatory investigations.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -283633,7 +283633,7 @@
       "parents": [
         "http://lmss.sali.org/5mRMYwA4Q89TQvV55KrCQm"
       ],
-      "definition": null,
+      "definition": "Data Subject Access Request Practice is the handling of a client's response to a request by an individual to access, correct, or delete their personal data.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -283648,7 +283648,7 @@
       "parents": [
         "http://lmss.sali.org/5mRMYwA4Q89TQvV55KrCQm"
       ],
-      "definition": null,
+      "definition": "Data Breach Response Practice is the handling of a client's response to a data breach, including investigation, notification, and regulatory compliance.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -283663,7 +283663,7 @@
       "parents": [
         "http://lmss.sali.org/R9p98NogvwJk1MnJgYzuiZd"
       ],
-      "definition": null,
+      "definition": "Advice on data protection and cybersecurity obligations - including compliance with applicable laws and standards, incident response and breach notification, risk assessments, and the development of security policies and governance frameworks.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -283753,7 +283753,7 @@
       "parents": [
         "http://lmss.sali.org/R7epmKzXnQGUjQ78UEKxoTG"
       ],
-      "definition": null,
+      "definition": "Internal Investigations Practice refers to the legal practice of conducting or advising on investigations initiated by an organization into its own conduct or employees—typically in response to allegations of misconduct or compliance violations—to assess liability and inform remedial action or potential regulatory response.",
       "examples": [],
       "pref_label": null,
       "sources": [],
@@ -283768,7 +283768,7 @@
       "parents": [
         "http://lmss.sali.org/R7epmKzXnQGUjQ78UEKxoTG"
       ],
-      "definition": null,
+      "definition": "Government Investigations Practice refers to the legal practice of representing individuals or organizations in investigations initiated by government agencies such as the DOJ or SEC",
       "examples": [],
       "pref_label": null,
       "sources": [],
