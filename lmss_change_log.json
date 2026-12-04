@@ -2954,6 +2954,26 @@
       ],
       "changed_by": "Jim Hannigan",
       "timestamp": "2026-12-04T22:37:23.223908+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RJgCz3oLM22bNgWILGy0L",
+      "label": "Standalone Material Adverse Effect Termination Right",
+      "old": [
+        "http://lmss.sali.org/0pY7uwLdj5viJHqC9Ld3Vn",
+        "http://lmss.sali.org/R8UELEvq0EkRnKE9zMt5IfZ"
+      ],
+      "new": [
+        "http://lmss.sali.org/0pY7uwLdj5viJHqC9Ld3Vn"
+      ],
+      "old_labels": [
+        "Termination Rights",
+        "Conditions to Closing"
+      ],
+      "new_labels": [
+        "Termination Rights"
+      ],
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-04T22:37:33.885876+00:00"
     }
   ],
   "withdrawn": [],
@@ -22108,5 +22128,5 @@
       "timestamp": "2026-10-21T19:18:22.204805+00:00"
     }
   ],
-  "last_updated": "2026-12-04T22:37:24.179314+00:00"
+  "last_updated": "2026-12-04T22:37:34.635737+00:00"
 }
