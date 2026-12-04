@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.0",
-    "generated_at": "2026-12-04T22:33:12Z",
+    "generated_at": "2026-12-04T22:37:23Z",
     "node_count": 18559,
     "language": "en"
   },
@@ -229396,7 +229396,8 @@
       "status": "beta",
       "deprecated": false,
       "parents": [
-        "http://lmss.sali.org/R8UELEvq0EkRnKE9zMt5IfZ"
+        "http://lmss.sali.org/R8UELEvq0EkRnKE9zMt5IfZ",
+        "http://lmss.sali.org/0pY7uwLdj5viJHqC9Ld3Vn"
       ],
       "definition": "A Standalone Material Adverse Effect (MAE) Termination Right, is a legal provision that allows a party to terminate a contract if an event or circumstance occurs that has a significant negative impact on the value or profitability of the subject matter of the contract, and this provision is not tied to any other termination rights in the contract.",
       "examples": [],
