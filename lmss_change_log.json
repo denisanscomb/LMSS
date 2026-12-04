@@ -993,6 +993,13 @@
       "parent_iri": "http://lmss.sali.org/RgBq3kUkMfNYtUi93XIh0i",
       "changed_by": "Jim Hannigan",
       "timestamp": "2026-11-03T21:26:34.621721+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/5SaBLlEfiWxQWbZiYg6mbG",
+      "label": "Indemnification Basket Exclusions",
+      "parent_iri": "http://lmss.sali.org/5AGTUR1b9yXVJSpMOHOqZi",
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-04T22:23:01.482524+00:00"
     }
   ],
   "label_changed": [
@@ -22020,5 +22027,5 @@
       "timestamp": "2026-10-21T19:18:22.204805+00:00"
     }
   ],
-  "last_updated": "2026-11-29T22:27:04.356195+00:00"
+  "last_updated": "2026-12-04T22:23:02.919865+00:00"
 }
