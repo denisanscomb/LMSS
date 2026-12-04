@@ -1014,6 +1014,13 @@
       "parent_iri": "http://lmss.sali.org/0pY7uwLdj5viJHqC9Ld3Vn",
       "changed_by": "Jim Hannigan",
       "timestamp": "2026-12-04T22:32:40.383587+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/748dmASjvd6xz0VMXxjLBR",
+      "label": "Drop-dead Date Termination Right",
+      "parent_iri": "http://lmss.sali.org/0pY7uwLdj5viJHqC9Ld3Vn",
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-04T22:33:12.861184+00:00"
     }
   ],
   "label_changed": [
@@ -22081,5 +22088,5 @@
       "timestamp": "2026-10-21T19:18:22.204805+00:00"
     }
   ],
-  "last_updated": "2026-12-04T22:32:41.291450+00:00"
+  "last_updated": "2026-12-04T22:33:13.776943+00:00"
 }
