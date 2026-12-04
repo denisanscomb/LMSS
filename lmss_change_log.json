@@ -2900,6 +2900,26 @@
       ],
       "changed_by": "Jim Hannigan",
       "timestamp": "2026-12-04T22:30:49.509210+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RCLGQsilSLhiEYMG8njnuvc",
+      "label": "Fiduciary Termination Right",
+      "old": [
+        "http://lmss.sali.org/0pY7uwLdj5viJHqC9Ld3Vn",
+        "http://lmss.sali.org/R8S6XHMUuU5cg5gdDri7LuL"
+      ],
+      "new": [
+        "http://lmss.sali.org/0pY7uwLdj5viJHqC9Ld3Vn"
+      ],
+      "old_labels": [
+        "Termination Rights",
+        "Deal Protection and Related Provisions"
+      ],
+      "new_labels": [
+        "Termination Rights"
+      ],
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-04T22:31:13.291933+00:00"
     }
   ],
   "withdrawn": [],
@@ -22054,5 +22074,5 @@
       "timestamp": "2026-10-21T19:18:22.204805+00:00"
     }
   ],
-  "last_updated": "2026-12-04T22:30:50.383411+00:00"
+  "last_updated": "2026-12-04T22:31:14.049451+00:00"
 }
