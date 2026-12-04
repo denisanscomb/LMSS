@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": "2.0",
-    "generated_at": "2026-12-04T22:23:01Z",
-    "node_count": 18556,
+    "generated_at": "2026-12-04T22:30:19Z",
+    "node_count": 18557,
     "language": "en"
   },
   "nodes": {
@@ -285196,6 +285196,21 @@
       "deprecated": false,
       "parents": [
         "http://lmss.sali.org/5AGTUR1b9yXVJSpMOHOqZi"
+      ],
+      "definition": null,
+      "examples": [],
+      "pref_label": null,
+      "sources": [],
+      "legacy_iri": null,
+      "node_type": "class"
+    },
+    "http://lmss.sali.org/0pY7uwLdj5viJHqC9Ld3Vn": {
+      "iri": "http://lmss.sali.org/0pY7uwLdj5viJHqC9Ld3Vn",
+      "label": "Termination Rights",
+      "status": "beta",
+      "deprecated": false,
+      "parents": [
+        "http://lmss.sali.org/R8S6XHMUuU5cg5gdDri7LuL"
       ],
       "definition": null,
       "examples": [],
