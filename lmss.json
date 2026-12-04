@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": "2.0",
-    "generated_at": "2026-12-04T22:31:13Z",
-    "node_count": 18557,
+    "generated_at": "2026-12-04T22:32:40Z",
+    "node_count": 18558,
     "language": "en"
   },
   "nodes": {
@@ -285211,6 +285211,21 @@
       "deprecated": false,
       "parents": [
         "http://lmss.sali.org/R8S6XHMUuU5cg5gdDri7LuL"
+      ],
+      "definition": null,
+      "examples": [],
+      "pref_label": null,
+      "sources": [],
+      "legacy_iri": null,
+      "node_type": "class"
+    },
+    "http://lmss.sali.org/5LH7cNv1WrEq7I3lQSrXAf": {
+      "iri": "http://lmss.sali.org/5LH7cNv1WrEq7I3lQSrXAf",
+      "label": "Mutual Consent Termination Right",
+      "status": "beta",
+      "deprecated": false,
+      "parents": [
+        "http://lmss.sali.org/0pY7uwLdj5viJHqC9Ld3Vn"
       ],
       "definition": null,
       "examples": [],

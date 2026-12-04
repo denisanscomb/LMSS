@@ -1007,6 +1007,13 @@
       "parent_iri": "http://lmss.sali.org/R8S6XHMUuU5cg5gdDri7LuL",
       "changed_by": "Jim Hannigan",
       "timestamp": "2026-12-04T22:30:19.536628+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/5LH7cNv1WrEq7I3lQSrXAf",
+      "label": "Mutual Consent Termination Right",
+      "parent_iri": "http://lmss.sali.org/0pY7uwLdj5viJHqC9Ld3Vn",
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-04T22:32:40.383587+00:00"
     }
   ],
   "label_changed": [
@@ -22074,5 +22081,5 @@
       "timestamp": "2026-10-21T19:18:22.204805+00:00"
     }
   ],
-  "last_updated": "2026-12-04T22:31:14.049451+00:00"
+  "last_updated": "2026-12-04T22:32:41.291450+00:00"
 }
