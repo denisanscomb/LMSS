@@ -1021,6 +1021,13 @@
       "parent_iri": "http://lmss.sali.org/0pY7uwLdj5viJHqC9Ld3Vn",
       "changed_by": "Jim Hannigan",
       "timestamp": "2026-12-04T22:33:12.861184+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/6VoBOeYp9k6CYj1TkxEMxq",
+      "label": "Post-Closing Adjustment",
+      "parent_iri": "http://lmss.sali.org/R8UELEvq0EkRnKE9zMt5IfZ",
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-04T22:39:39.436397+00:00"
     }
   ],
   "label_changed": [
@@ -22128,5 +22135,5 @@
       "timestamp": "2026-10-21T19:18:22.204805+00:00"
     }
   ],
-  "last_updated": "2026-12-04T22:37:34.635737+00:00"
+  "last_updated": "2026-12-04T22:39:40.470000+00:00"
 }

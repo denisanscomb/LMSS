@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": "2.0",
-    "generated_at": "2026-12-04T22:37:33Z",
-    "node_count": 18559,
+    "generated_at": "2026-12-04T22:39:39Z",
+    "node_count": 18560,
     "language": "en"
   },
   "nodes": {
@@ -285241,6 +285241,21 @@
       "deprecated": false,
       "parents": [
         "http://lmss.sali.org/0pY7uwLdj5viJHqC9Ld3Vn"
+      ],
+      "definition": null,
+      "examples": [],
+      "pref_label": null,
+      "sources": [],
+      "legacy_iri": null,
+      "node_type": "class"
+    },
+    "http://lmss.sali.org/6VoBOeYp9k6CYj1TkxEMxq": {
+      "iri": "http://lmss.sali.org/6VoBOeYp9k6CYj1TkxEMxq",
+      "label": "Post-Closing Adjustment",
+      "status": "beta",
+      "deprecated": false,
+      "parents": [
+        "http://lmss.sali.org/R8UELEvq0EkRnKE9zMt5IfZ"
       ],
       "definition": null,
       "examples": [],
