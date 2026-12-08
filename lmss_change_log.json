@@ -1534,6 +1534,13 @@
       "new": "Material Adverse Effect Definition",
       "changed_by": "Jim Hannigan",
       "timestamp": "2026-11-03T21:25:41.414648+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/5xBrD5HNtEb7Kh2b1c10PB",
+      "old": "Amendment of Certification",
+      "new": "Amendment of Certification Document",
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-08T23:05:59.509209+00:00"
     }
   ],
   "deprecated_changed": [
@@ -22156,5 +22163,5 @@
       "timestamp": "2026-10-21T19:18:22.204805+00:00"
     }
   ],
-  "last_updated": "2026-12-08T23:04:57.938995+00:00"
+  "last_updated": "2026-12-08T23:06:01.261766+00:00"
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.0",
-    "generated_at": "2026-12-08T23:04:56Z",
+    "generated_at": "2026-12-08T23:05:59Z",
     "node_count": 18563,
     "language": "en"
   },
@@ -285281,7 +285281,7 @@
     },
     "http://lmss.sali.org/5xBrD5HNtEb7Kh2b1c10PB": {
       "iri": "http://lmss.sali.org/5xBrD5HNtEb7Kh2b1c10PB",
-      "label": "Amendment of Certification",
+      "label": "Amendment of Certification Document",
       "status": "beta",
       "deprecated": false,
       "parents": [
