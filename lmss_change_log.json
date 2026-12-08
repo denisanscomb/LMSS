@@ -1028,6 +1028,13 @@
       "parent_iri": "http://lmss.sali.org/R8UELEvq0EkRnKE9zMt5IfZ",
       "changed_by": "Jim Hannigan",
       "timestamp": "2026-12-04T22:39:39.436397+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/5JySsfyadW0CxDwCOU6VuW",
+      "label": "Labor and Employment Documents",
+      "parent_iri": "http://lmss.sali.org/RBCzyIAi2Hjl80hfQr8wAMR",
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-08T23:03:58.055724+00:00"
     }
   ],
   "label_changed": [
@@ -22135,5 +22142,5 @@
       "timestamp": "2026-10-21T19:18:22.204805+00:00"
     }
   ],
-  "last_updated": "2026-12-04T22:39:40.470000+00:00"
+  "last_updated": "2026-12-08T23:03:59.826538+00:00"
 }
