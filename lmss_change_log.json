@@ -1035,6 +1035,13 @@
       "parent_iri": "http://lmss.sali.org/RBCzyIAi2Hjl80hfQr8wAMR",
       "changed_by": "Jim Hannigan",
       "timestamp": "2026-12-08T23:03:58.055724+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/5xBrD5HNtEb7Kh2b1c10PB",
+      "label": "Amendment of Certification",
+      "parent_iri": "http://lmss.sali.org/5JySsfyadW0CxDwCOU6VuW",
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-08T23:04:27.783212+00:00"
     }
   ],
   "label_changed": [
@@ -22142,5 +22149,5 @@
       "timestamp": "2026-10-21T19:18:22.204805+00:00"
     }
   ],
-  "last_updated": "2026-12-08T23:03:59.826538+00:00"
+  "last_updated": "2026-12-08T23:04:28.850719+00:00"
 }
