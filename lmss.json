@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.0",
-    "generated_at": "2026-12-30T23:04:28Z",
+    "generated_at": "2026-12-30T23:04:49Z",
     "node_count": 18563,
     "language": "en"
   },
@@ -75095,7 +75095,7 @@
       "iri": "http://lmss.sali.org/R7tihKK0L440nkLIrRcdCkh",
       "label": "Provider Level",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/R7tKtki2tvT0I1cpSLJSWRF"
       ],
