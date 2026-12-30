@@ -1660,6 +1660,231 @@
       "reason": null,
       "changed_by": "Jim Hannigan",
       "timestamp": "2026-12-30T23:01:49.819500+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RCIQtHHdQl861KZaBklud18",
+      "label": "Provider Timekeeper Level",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509074+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RTSiUmV98XcJo4iDnUhMmb",
+      "label": "Paralegal",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509098+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RcTA2iQmrtqOnX3WrjJIp8",
+      "label": "Lawyer",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509127+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RrOlEPl4Uzef7bEh1UpYBb",
+      "label": "Limited License Legal Technician",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509134+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/R7grtX0SZQxmXO9TE5sdGzE",
+      "label": "Guardian Ad Litem Attorney",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509140+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/R92FXCsBJUqz45E5MN18GQI",
+      "label": "Year of Law Degree Graduation",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509145+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RBZACl2VIIF7KHM9riWyBg7",
+      "label": "Special Counsel",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509150+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RBu4G0fGR03P9qzzvvp00tK",
+      "label": "Firm Of Counsel",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509154+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RCar9tX8a2tLTeQL3XD1XZG",
+      "label": "Legal Aid Attorney",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509159+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RChRXRlMt5J5wkUApU4J9zz",
+      "label": "Lawyer's Admission to Practice in a Jurisdiction",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509164+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RDWrlAT5y1sm1PdlKJzlEwj",
+      "label": "Prosecutor",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509168+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RDZqAEp47Hwg3SOSMpD7lQh",
+      "label": "Firm Partner / Shareholder",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509173+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RFJ69YSKEGMCQh0emzDcu0",
+      "label": "Firm Associate",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509177+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RS1dtoXTwsMZcmQ5NiyvLT",
+      "label": "Protection and Advocacy Attorney",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509182+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RadAvJ7EdvJm13pHxKGCSa",
+      "label": "Client Relationship Role",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509187+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/Rslx2R4OEGw6tfdMiFvU7K",
+      "label": "Public Defender",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509193+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/R9tIoV6NSL01NJcZzv2QgzY",
+      "label": "Lawyer's Bar Identifier",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509197+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RFDJaDDNdrylbcqYqc3d3R",
+      "label": "Year of Lawyer's Admission to Practice in a Jurisdiction",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509200+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/R8KQ6nS2QG4nNITfi4PTfdK",
+      "label": "Firm Equity Partner",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509204+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RBoq9SKvBZPLwNnSkQ8TMNn",
+      "label": "Firm Non-Equity Partner",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509207+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/R9SS4ShMrRoDS7ps7dIlyLF",
+      "label": "Summer Associate",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509211+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/R4O64EZ9f8sZokT55KBbKr",
+      "label": "Relationship Attorney",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509215+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/R8aCoZ8sdfYcOOYzh2UkpLW",
+      "label": "Responsible Attorney",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509218+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RBYhRNuXhZViZ7pJ1utkcts",
+      "label": "Billing Attorney",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509221+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/REPW95B9oVU4oRcfhrwAj0",
+      "label": "Originating Attorney",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:04:28.509224+00:00"
     }
   ],
   "parent_changed": [
@@ -22284,5 +22509,5 @@
       "timestamp": "2026-10-21T19:18:22.204805+00:00"
     }
   ],
-  "last_updated": "2026-12-30T23:03:22.460682+00:00"
+  "last_updated": "2026-12-30T23:04:29.703042+00:00"
 }

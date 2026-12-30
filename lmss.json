@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.0",
-    "generated_at": "2026-12-30T23:03:21Z",
+    "generated_at": "2026-12-30T23:04:28Z",
     "node_count": 18563,
     "language": "en"
   },
@@ -41563,7 +41563,7 @@
       "iri": "http://lmss.sali.org/R4O64EZ9f8sZokT55KBbKr",
       "label": "Relationship Attorney",
       "status": "beta",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RadAvJ7EdvJm13pHxKGCSa"
       ],
@@ -70213,7 +70213,7 @@
       "iri": "http://lmss.sali.org/R7grtX0SZQxmXO9TE5sdGzE",
       "label": "Guardian Ad Litem Attorney",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RcTA2iQmrtqOnX3WrjJIp8"
       ],
@@ -88808,7 +88808,7 @@
       "iri": "http://lmss.sali.org/R8KQ6nS2QG4nNITfi4PTfdK",
       "label": "Firm Equity Partner",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RDZqAEp47Hwg3SOSMpD7lQh"
       ],
@@ -94896,7 +94896,7 @@
       "iri": "http://lmss.sali.org/R8aCoZ8sdfYcOOYzh2UkpLW",
       "label": "Responsible Attorney",
       "status": "beta",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RadAvJ7EdvJm13pHxKGCSa"
       ],
@@ -106477,7 +106477,7 @@
       "iri": "http://lmss.sali.org/R92FXCsBJUqz45E5MN18GQI",
       "label": "Year of Law Degree Graduation",
       "status": "beta",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RcTA2iQmrtqOnX3WrjJIp8"
       ],
@@ -119554,7 +119554,7 @@
       "iri": "http://lmss.sali.org/R9SS4ShMrRoDS7ps7dIlyLF",
       "label": "Summer Associate",
       "status": "beta",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RFJ69YSKEGMCQh0emzDcu0"
       ],
@@ -129046,7 +129046,7 @@
       "iri": "http://lmss.sali.org/R9tIoV6NSL01NJcZzv2QgzY",
       "label": "Lawyer's Bar Identifier",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RChRXRlMt5J5wkUApU4J9zz"
       ],
@@ -153343,7 +153343,7 @@
       "iri": "http://lmss.sali.org/RBYhRNuXhZViZ7pJ1utkcts",
       "label": "Billing Attorney",
       "status": "beta",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RadAvJ7EdvJm13pHxKGCSa"
       ],
@@ -153663,7 +153663,7 @@
       "iri": "http://lmss.sali.org/RBZACl2VIIF7KHM9riWyBg7",
       "label": "Special Counsel",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RcTA2iQmrtqOnX3WrjJIp8"
       ],
@@ -159658,7 +159658,7 @@
       "iri": "http://lmss.sali.org/RBoq9SKvBZPLwNnSkQ8TMNn",
       "label": "Firm Non-Equity Partner",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RDZqAEp47Hwg3SOSMpD7lQh"
       ],
@@ -161627,7 +161627,7 @@
       "iri": "http://lmss.sali.org/RBu4G0fGR03P9qzzvvp00tK",
       "label": "Firm Of Counsel",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RcTA2iQmrtqOnX3WrjJIp8"
       ],
@@ -174285,7 +174285,7 @@
       "iri": "http://lmss.sali.org/RCIQtHHdQl861KZaBklud18",
       "label": "Provider Timekeeper Level",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/R7tihKK0L440nkLIrRcdCkh",
         "http://lmss.sali.org/R7tKtki2tvT0I1cpSLJSWRF"
@@ -181056,7 +181056,7 @@
       "iri": "http://lmss.sali.org/RCar9tX8a2tLTeQL3XD1XZG",
       "label": "Legal Aid Attorney",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RcTA2iQmrtqOnX3WrjJIp8"
       ],
@@ -183344,7 +183344,7 @@
       "iri": "http://lmss.sali.org/RChRXRlMt5J5wkUApU4J9zz",
       "label": "Lawyer's Admission to Practice in a Jurisdiction",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RcTA2iQmrtqOnX3WrjJIp8"
       ],
@@ -204693,7 +204693,7 @@
       "iri": "http://lmss.sali.org/RDWrlAT5y1sm1PdlKJzlEwj",
       "label": "Prosecutor",
       "status": "beta",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RcTA2iQmrtqOnX3WrjJIp8"
       ],
@@ -205526,7 +205526,7 @@
       "iri": "http://lmss.sali.org/RDZqAEp47Hwg3SOSMpD7lQh",
       "label": "Firm Partner / Shareholder",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RcTA2iQmrtqOnX3WrjJIp8"
       ],
@@ -220297,7 +220297,7 @@
       "iri": "http://lmss.sali.org/REPW95B9oVU4oRcfhrwAj0",
       "label": "Originating Attorney",
       "status": "beta",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RadAvJ7EdvJm13pHxKGCSa"
       ],
@@ -225097,7 +225097,7 @@
       "iri": "http://lmss.sali.org/RFDJaDDNdrylbcqYqc3d3R",
       "label": "Year of Lawyer's Admission to Practice in a Jurisdiction",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RChRXRlMt5J5wkUApU4J9zz"
       ],
@@ -225714,7 +225714,7 @@
       "iri": "http://lmss.sali.org/RFJ69YSKEGMCQh0emzDcu0",
       "label": "Firm Associate",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RcTA2iQmrtqOnX3WrjJIp8"
       ],
@@ -236276,7 +236276,7 @@
       "iri": "http://lmss.sali.org/RS1dtoXTwsMZcmQ5NiyvLT",
       "label": "Protection and Advocacy Attorney",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RcTA2iQmrtqOnX3WrjJIp8"
       ],
@@ -237471,7 +237471,7 @@
       "iri": "http://lmss.sali.org/RTSiUmV98XcJo4iDnUhMmb",
       "label": "Paralegal",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RCIQtHHdQl861KZaBklud18",
         "http://lmss.sali.org/RCeEdzen5sS4qh0lfvncqh7"
@@ -243470,7 +243470,7 @@
       "iri": "http://lmss.sali.org/RadAvJ7EdvJm13pHxKGCSa",
       "label": "Client Relationship Role",
       "status": "beta",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RcTA2iQmrtqOnX3WrjJIp8"
       ],
@@ -245046,7 +245046,7 @@
       "iri": "http://lmss.sali.org/RcTA2iQmrtqOnX3WrjJIp8",
       "label": "Lawyer",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/R7tKtki2tvT0I1cpSLJSWRF",
         "http://lmss.sali.org/RCIQtHHdQl861KZaBklud18"
@@ -256451,7 +256451,7 @@
       "iri": "http://lmss.sali.org/RrOlEPl4Uzef7bEh1UpYBb",
       "label": "Limited License Legal Technician",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RCIQtHHdQl861KZaBklud18",
         "http://lmss.sali.org/RCeEdzen5sS4qh0lfvncqh7"
@@ -257707,7 +257707,7 @@
       "iri": "http://lmss.sali.org/Rslx2R4OEGw6tfdMiFvU7K",
       "label": "Public Defender",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RcTA2iQmrtqOnX3WrjJIp8"
       ],
