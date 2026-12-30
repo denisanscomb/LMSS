@@ -3009,6 +3009,26 @@
       ],
       "changed_by": "Jim Hannigan",
       "timestamp": "2026-12-04T22:37:33.885876+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RQxwZ0byxdnIYBnX6xystH",
+      "label": "Provider Non-Timekeeper Level",
+      "old": [
+        "http://lmss.sali.org/R7tihKK0L440nkLIrRcdCkh"
+      ],
+      "new": [
+        "http://lmss.sali.org/R7tKtki2tvT0I1cpSLJSWRF",
+        "http://lmss.sali.org/R7tihKK0L440nkLIrRcdCkh"
+      ],
+      "old_labels": [
+        "Provider Level"
+      ],
+      "new_labels": [
+        "Legal Services Provider - Person",
+        "Provider Level"
+      ],
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:00:47.034861+00:00"
     }
   ],
   "withdrawn": [],
@@ -22163,5 +22183,5 @@
       "timestamp": "2026-10-21T19:18:22.204805+00:00"
     }
   ],
-  "last_updated": "2026-12-08T23:06:01.261766+00:00"
+  "last_updated": "2026-12-30T23:00:48.929554+00:00"
 }

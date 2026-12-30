@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.0",
-    "generated_at": "2026-12-08T23:05:59Z",
+    "generated_at": "2026-12-30T23:00:47Z",
     "node_count": 18563,
     "language": "en"
   },
@@ -235404,7 +235404,8 @@
       "status": "accepted",
       "deprecated": false,
       "parents": [
-        "http://lmss.sali.org/R7tihKK0L440nkLIrRcdCkh"
+        "http://lmss.sali.org/R7tihKK0L440nkLIrRcdCkh",
+        "http://lmss.sali.org/R7tKtki2tvT0I1cpSLJSWRF"
       ],
       "definition": "A Provider Non-Timekeeper Level is a category of personnel within a law firm who do not bill clients for their time, such as knowledge managers, pricing personnel, discovery personnel, accounting personnel, assistants/secretaries, administrators, and marketing personnel.",
       "examples": [],
