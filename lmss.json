@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.0",
-    "generated_at": "2026-12-30T23:00:47Z",
+    "generated_at": "2026-12-30T23:01:49Z",
     "node_count": 18563,
     "language": "en"
   },
@@ -62635,7 +62635,7 @@
       "iri": "http://lmss.sali.org/R7KwjAGH04YXSDBLO1OrlxR",
       "label": "Librarian",
       "status": "beta",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RCeEdzen5sS4qh0lfvncqh7",
         "http://lmss.sali.org/RQxwZ0byxdnIYBnX6xystH"
@@ -91476,7 +91476,7 @@
       "iri": "http://lmss.sali.org/R8R9Nh01rABqHHrtndWIJzw",
       "label": "Firm Knowledge Manager",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RCeEdzen5sS4qh0lfvncqh7",
         "http://lmss.sali.org/RQxwZ0byxdnIYBnX6xystH"
@@ -112665,7 +112665,7 @@
       "iri": "http://lmss.sali.org/R9Cb2vPDnBbUMQTXMAL5053",
       "label": "Firm Pricing Personnel",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RCeEdzen5sS4qh0lfvncqh7",
         "http://lmss.sali.org/RQxwZ0byxdnIYBnX6xystH"
@@ -120904,7 +120904,7 @@
       "iri": "http://lmss.sali.org/R9WAV8Bcwj9gmehX5hG21qc",
       "label": "Firm Discovery Personnel",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RCeEdzen5sS4qh0lfvncqh7",
         "http://lmss.sali.org/RQxwZ0byxdnIYBnX6xystH"
@@ -129243,7 +129243,7 @@
       "iri": "http://lmss.sali.org/R9tuIhKlUCKz2ueksbuTsJr",
       "label": "Firm Accounting Personnel",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RCeEdzen5sS4qh0lfvncqh7",
         "http://lmss.sali.org/RQxwZ0byxdnIYBnX6xystH"
@@ -166170,7 +166170,7 @@
       "iri": "http://lmss.sali.org/RC46y5r2N3zQkebuDscWUlH",
       "label": "Firm Assistant / Secretary",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RCeEdzen5sS4qh0lfvncqh7",
         "http://lmss.sali.org/RQxwZ0byxdnIYBnX6xystH"
@@ -235402,7 +235402,7 @@
       "iri": "http://lmss.sali.org/RQxwZ0byxdnIYBnX6xystH",
       "label": "Provider Non-Timekeeper Level",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/R7tihKK0L440nkLIrRcdCkh",
         "http://lmss.sali.org/R7tKtki2tvT0I1cpSLJSWRF"
@@ -247650,7 +247650,7 @@
       "iri": "http://lmss.sali.org/Rg0eYCEL8F2mZNzegLGntR",
       "label": "Firm Administrator",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RCeEdzen5sS4qh0lfvncqh7",
         "http://lmss.sali.org/RQxwZ0byxdnIYBnX6xystH"
@@ -251371,7 +251371,7 @@
       "iri": "http://lmss.sali.org/RkTW6noLv5Ycc4Hxw7zVZ9",
       "label": "Firm Marketing Personnel",
       "status": "accepted",
-      "deprecated": false,
+      "deprecated": true,
       "parents": [
         "http://lmss.sali.org/RCeEdzen5sS4qh0lfvncqh7",
         "http://lmss.sali.org/RQxwZ0byxdnIYBnX6xystH"

@@ -1579,6 +1579,87 @@
       "reason": null,
       "changed_by": "Jim Hannigan",
       "timestamp": "2026-10-13T23:14:18.264192+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RQxwZ0byxdnIYBnX6xystH",
+      "label": "Provider Non-Timekeeper Level",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:01:49.819415+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/R7KwjAGH04YXSDBLO1OrlxR",
+      "label": "Librarian",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:01:49.819450+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/R8R9Nh01rABqHHrtndWIJzw",
+      "label": "Firm Knowledge Manager",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:01:49.819457+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/R9Cb2vPDnBbUMQTXMAL5053",
+      "label": "Firm Pricing Personnel",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:01:49.819464+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/R9WAV8Bcwj9gmehX5hG21qc",
+      "label": "Firm Discovery Personnel",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:01:49.819471+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/R9tuIhKlUCKz2ueksbuTsJr",
+      "label": "Firm Accounting Personnel",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:01:49.819476+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RC46y5r2N3zQkebuDscWUlH",
+      "label": "Firm Assistant / Secretary",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:01:49.819482+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/Rg0eYCEL8F2mZNzegLGntR",
+      "label": "Firm Administrator",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:01:49.819494+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RkTW6noLv5Ycc4Hxw7zVZ9",
+      "label": "Firm Marketing Personnel",
+      "old": false,
+      "new": true,
+      "reason": null,
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:01:49.819500+00:00"
     }
   ],
   "parent_changed": [
@@ -22183,5 +22264,5 @@
       "timestamp": "2026-10-21T19:18:22.204805+00:00"
     }
   ],
-  "last_updated": "2026-12-30T23:00:48.929554+00:00"
+  "last_updated": "2026-12-30T23:01:51.620759+00:00"
 }
