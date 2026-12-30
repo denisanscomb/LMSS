@@ -1541,6 +1541,13 @@
       "new": "Amendment of Certification Document",
       "changed_by": "Jim Hannigan",
       "timestamp": "2026-12-08T23:05:59.509209+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/RkTW6noLv5Ycc4Hxw7zVZ9",
+      "old": "Firm Marketing Personnel",
+      "new": "Firm Marketing and Business Development Personnel",
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:05:39.317609+00:00"
     }
   ],
   "deprecated_changed": [
@@ -22518,5 +22525,5 @@
       "timestamp": "2026-10-21T19:18:22.204805+00:00"
     }
   ],
-  "last_updated": "2026-12-30T23:04:50.237058+00:00"
+  "last_updated": "2026-12-30T23:05:41.169438+00:00"
 }

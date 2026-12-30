@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.0",
-    "generated_at": "2026-12-30T23:04:49Z",
+    "generated_at": "2026-12-30T23:05:39Z",
     "node_count": 18563,
     "language": "en"
   },
@@ -251370,7 +251370,7 @@
     },
     "http://lmss.sali.org/RkTW6noLv5Ycc4Hxw7zVZ9": {
       "iri": "http://lmss.sali.org/RkTW6noLv5Ycc4Hxw7zVZ9",
-      "label": "Firm Marketing Personnel",
+      "label": "Firm Marketing and Business Development Personnel",
       "status": "accepted",
       "deprecated": true,
       "parents": [
