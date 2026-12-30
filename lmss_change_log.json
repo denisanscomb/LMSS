@@ -22523,7 +22523,13 @@
       "label": "Breach of No-Shop",
       "changed_by": "Jim Hannigan",
       "timestamp": "2026-10-21T19:18:22.204805+00:00"
+    },
+    {
+      "iri": "http://lmss.sali.org/R897SOOUU4pd3j8rBA6nAsQ",
+      "label": "Buyer's Jurisdiction",
+      "changed_by": "Jim Hannigan",
+      "timestamp": "2026-12-30T23:07:19.329590+00:00"
     }
   ],
-  "last_updated": "2026-12-30T23:05:41.169438+00:00"
+  "last_updated": "2026-12-30T23:07:21.166788+00:00"
 }

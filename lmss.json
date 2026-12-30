@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": "2.0",
-    "generated_at": "2026-12-30T23:05:39Z",
-    "node_count": 18563,
+    "generated_at": "2026-12-30T23:07:19Z",
+    "node_count": 18562,
     "language": "en"
   },
   "nodes": {
@@ -82925,23 +82925,6 @@
       "pref_label": "Tukuma novads",
       "sources": [],
       "legacy_iri": "http://code.sali.org/v1/LMSS/#Loc-EUR-LV-LV+099",
-      "node_type": "class"
-    },
-    "http://lmss.sali.org/R897SOOUU4pd3j8rBA6nAsQ": {
-      "iri": "http://lmss.sali.org/R897SOOUU4pd3j8rBA6nAsQ",
-      "label": "Buyer's Jurisdiction",
-      "status": "beta",
-      "deprecated": false,
-      "parents": [
-        "http://lmss.sali.org/RjM80CC0FA0G2sKxmlbaJF"
-      ],
-      "definition": "The Buyer's Jurisdiction refers to the legal authority or geographic location in which a company or individual purchasing another company has the power to enforce their rights and obligations related to the acquisition.",
-      "examples": [],
-      "pref_label": null,
-      "sources": [
-        "ABA M&A Deal Points Study"
-      ],
-      "legacy_iri": null,
       "node_type": "class"
     },
     "http://lmss.sali.org/R897db5F7C235561daf2Bbcb": {
